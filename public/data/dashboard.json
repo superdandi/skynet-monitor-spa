@@ -287,6 +287,7 @@
       ]
     },
     {
+      "id": "2026-11-17-cve-ghsa-j7qq-vr8c-xvw3-mlflow-crewai-autologging-records-llm-provider-api-keys-",
       "severity": "HIGH",
       "date": "2026-11-17",
       "title": "CVE: GHSA-j7qq-vr8c-xvw3 - MLflow CrewAI autologging records LLM provider API keys in logged trace spans",
@@ -298,10 +299,10 @@
         "autonomous-ai",
         "supply-chain",
         "ai-defense"
-      ],
-      "id": "2026-11-17-cve-ghsa-j7qq-vr8c-xvw3-mlflow-crewai-autologging-records-llm-provider-api-keys-"
+      ]
     },
     {
+      "id": "2026-11-17-cve-ghsa-26p8-2jq9-3vq9-mlflow-vulnerable-to-remote-code-execution-on-unauthenti",
       "severity": "CRITICAL",
       "date": "2026-11-17",
       "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer deserialization importing caller-placed ",
@@ -312,18 +313,17 @@
         "supply-chain",
         "market-impact",
         "meta-ai"
-      ],
-      "id": "2026-11-17-cve-ghsa-26p8-2jq9-3vq9-mlflow-vulnerable-to-remote-code-execution-on-unauthenti"
+      ]
     },
     {
+      "id": "2026-11-17-cve-ghsa-m65p-9j7q-6w33-mlflow-vulnerable-to-arbitrary-file-read-on-unauthentica",
       "severity": "CRITICAL",
       "date": "2026-11-17",
       "title": "CVE: GHSA-m65p-9j7q-6w33 - MLflow vulnerable to arbitrary file read on unauthenticated servers via prompt model version source",
       "summary": "### Summary On MLflow tracking servers running without authentication, which is the default for mlflow server, a remote attacker can read arbitrary files from the server’s filesystem by creating a model version tagged as a prompt whose source is a schemeless local path. The fix for CVE-2026-2614 in ",
       "source": "github.com",
       "company": null,
-      "tags": [],
-      "id": "2026-11-17-cve-ghsa-m65p-9j7q-6w33-mlflow-vulnerable-to-arbitrary-file-read-on-unauthentica"
+      "tags": []
     },
     {
       "id": "2026-11-16-google-finds-hackers-using-ai-agents-to-build-and-run-exploits-from-software-pat",
@@ -390,26 +390,27 @@
       ]
     },
     {
+      "id": "2026-11-16-cve-ghsa-vhcx-3pq2-4fvc-mlflow-path-traversal-vulnerability",
       "severity": "CRITICAL",
       "date": "2026-11-16",
       "title": "CVE: GHSA-vhcx-3pq2-4fvc - MLFlow path traversal vulnerability",
       "summary": "A path traversal vulnerability exists in the `extract_archive_to_dir` function within the `mlflow/pyfunc/dbconnect_artifact_cache.py` file of the mlflow/mlflow repository. This vulnerability, present in versions before v3.7.0, arises due to the lack of validation of tar member paths during extractio",
       "source": "nvd.nist.gov",
       "company": null,
-      "tags": [],
-      "id": "2026-11-16-cve-ghsa-vhcx-3pq2-4fvc-mlflow-path-traversal-vulnerability"
+      "tags": []
     },
     {
+      "id": "2026-11-16-cve-ghsa-4qq5-mxxx-m6gg-mlflow-authentication-requirement-bypass-can-allow-a-use",
       "severity": "MODERATE",
       "date": "2026-11-16",
       "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
       "summary": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
       "source": "nvd.nist.gov",
       "company": null,
-      "tags": [],
-      "id": "2026-11-16-cve-ghsa-4qq5-mxxx-m6gg-mlflow-authentication-requirement-bypass-can-allow-a-use"
+      "tags": []
     },
     {
+      "id": "2026-11-16-cve-ghsa-rvhj-8chj-8v3c-mlflow-command-injection-when-serving-models-with-enable",
       "severity": "MODERATE",
       "date": "2026-11-16",
       "title": "CVE: GHSA-rvhj-8chj-8v3c - Mlflow: Command Injection when serving models with enable_mlserver=True",
@@ -418,30 +419,30 @@
       "company": "Meta AI",
       "tags": [
         "meta-ai"
-      ],
-      "id": "2026-11-16-cve-ghsa-rvhj-8chj-8v3c-mlflow-command-injection-when-serving-models-with-enable"
+      ]
     },
     {
+      "id": "2026-11-16-cve-ghsa-r23q-823p-vmf7-mlflow-command-injection-vulnerability",
       "severity": "MODERATE",
       "date": "2026-11-16",
       "title": "CVE: GHSA-r23q-823p-vmf7 - MLflow Command Injection vulnerability",
       "summary": "A command injection vulnerability exists in MLflow's model serving container initialization code, specifically in the `_install_model_dependencies_to_env()` function. When deploying a model with `env_manager=LOCAL`, MLflow reads dependency specifications from the model artifact's `python_env.yaml` f",
       "source": "nvd.nist.gov",
       "company": null,
-      "tags": [],
-      "id": "2026-11-16-cve-ghsa-r23q-823p-vmf7-mlflow-command-injection-vulnerability"
+      "tags": []
     },
     {
+      "id": "2026-11-16-cve-ghsa-f798-qm4r-23r5-mlflow-allowed-arbitrary-files-to-be-put-onto-the-server",
       "severity": "MODERATE",
       "date": "2026-11-16",
       "title": "CVE: GHSA-f798-qm4r-23r5 - MLflow allowed arbitrary files to be PUT onto the server",
       "summary": "MLflow allowed arbitrary files to be PUT onto the server.",
       "source": "nvd.nist.gov",
       "company": null,
-      "tags": [],
-      "id": "2026-11-16-cve-ghsa-f798-qm4r-23r5-mlflow-allowed-arbitrary-files-to-be-put-onto-the-server"
+      "tags": []
     },
     {
+      "id": "2026-11-16-cve-ghsa-7qhf-v65m-g5f3-mlflow-fastapi-job-endpoints-under-ajax-api-3-0-jobs-are",
       "severity": "HIGH",
       "date": "2026-11-16",
       "title": "CVE: GHSA-7qhf-v65m-g5f3 - mlflow: FastAPI job endpoints under `/ajax-api/3.0/jobs/*` are not protected by authentication or authorization",
@@ -451,18 +452,17 @@
       "tags": [
         "privacy",
         "data-exposure"
-      ],
-      "id": "2026-11-16-cve-ghsa-7qhf-v65m-g5f3-mlflow-fastapi-job-endpoints-under-ajax-api-3-0-jobs-are"
+      ]
     },
     {
+      "id": "2026-11-16-cve-ghsa-59v3-898r-qwhj-mlflow-server-side-request-forgery-ssrf",
       "severity": "MODERATE",
       "date": "2026-11-16",
       "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
       "summary": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
       "source": "nvd.nist.gov",
       "company": null,
-      "tags": [],
-      "id": "2026-11-16-cve-ghsa-59v3-898r-qwhj-mlflow-server-side-request-forgery-ssrf"
+      "tags": []
     },
     {
       "id": "2026-11-15-cursor-says-stolen-fireworks-ai-key-led-to-trojanized-claude-code-extension-inci",
