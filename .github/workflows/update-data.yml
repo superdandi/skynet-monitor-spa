@@ -43,7 +43,11 @@ jobs:
     needs: refresh-data
     runs-on: ubuntu-latest
     steps:
+      # Checkout main at step time, not the SHA that started the workflow:
+      # refresh-data may have just pushed a new data commit.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Install Node
         uses: actions/setup-node@v4

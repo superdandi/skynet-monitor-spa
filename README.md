@@ -107,6 +107,10 @@ The dashboard doesn't wait for some human to hand-feed it (humans are unreliable
                  github.io/skynet-monitor-spa
 ```
 
+The deploy job checks out `main` when its step starts, not the SHA that began
+the run — otherwise it would silently build the data from *before* the bot's
+commit.
+
 Both jobs live in the **same workflow** on purpose. GitHub does not start a
 new workflow when a push was made by `GITHUB_TOKEN` (an anti-loop rule), so a
 separate `on: push` deploy job would never see the bot's data commits and the
