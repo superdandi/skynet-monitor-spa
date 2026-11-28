@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-11-27-switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-o",
       "severity": "CRITICAL",
       "date": "2026-11-27",
       "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
@@ -123,8 +124,7 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-11-27-switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-o"
+      ]
     },
     {
       "id": "2026-11-25-hackers-compromise-24-check-point-management-servers-in-suspected-ai-driven-atta",
