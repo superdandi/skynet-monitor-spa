@@ -81,6 +81,20 @@ export default function Dashboard({ data, theme, onThemeChange, wsConnected, mut
           </span>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
+          <a
+            href="https://superdandi.github.io/skynet-hub/"
+            title="SKYNET switchboard"
+            style={{
+              fontFamily: "'Share Tech Mono', monospace",
+              fontSize: mobile ? 9 : 10,
+              color: t.dim,
+              textDecoration: 'none',
+              borderBottom: `1px solid ${t.primary}40`,
+              paddingBottom: 2,
+            }}
+          >
+            {mobile ? '← HUB' : '← SWITCHBOARD'}
+          </a>
           <span style={{
             fontFamily: "'Share Tech Mono', monospace",
             fontSize: 11, color: t.dim,
