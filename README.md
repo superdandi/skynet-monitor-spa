@@ -89,6 +89,7 @@ The dashboard doesn't wait for some human to hand-feed it (humans are unreliable
 ┌─────────────────────────────────────────────────────────┐
 │  GitHub Actions: "Update Data" (cron: every 8h)         │
 │                                                         │
+│  job 1 · refresh-data                                   │
 │   node scripts/update-data.mjs                          │
 │     ├── 1. Fetch 7 security RSS feeds + OSV CVE API     │
 │     ├── 2. Filter for AI (OpenAI, Claude, Gemini, ...)  │
@@ -96,16 +97,26 @@ The dashboard doesn't wait for some human to hand-feed it (humans are unreliable
 │     ├── 4. Detect company (OpenAI, Anthropic, ...)      │
 │     ├── 5. Dedupe (ID + title similarity)               │
 │     ├── 6. Recompute threat level + market stats        │
-│     └── 7. Update data → commit → push                  │
+│     └── 7. Commit changed data → push to main           │
+│                                                         │
+│  job 2 · build-and-deploy (needs: refresh-data)         │
+│     └── pnpm build → dist/ → GitHub Pages               │
 │                                                         │
 └───────────────────────┬─────────────────────────────────┘
-                        │ push to main
-                        ▼
-      GitHub Actions: "Deploy to GitHub Pages"
-                        │  pnpm build → dist/
                         ▼
                  github.io/skynet-monitor-spa
 ```
+
+Both jobs live in the **same workflow** on purpose. GitHub does not start a
+new workflow when a push was made by `GITHUB_TOKEN` (an anti-loop rule), so a
+separate `on: push` deploy job would never see the bot's data commits and the
+site would quietly stay frozen in September. The deploy is chained with
+`needs:` instead, so every refresh is published immediately.
+
+The OSV.dev step queries AI/ML packages (`torch`, `tensorflow`, `transformers`,
+`langchain`, `openai`, `anthropic`, `mlflow`) and keeps advisories modified in
+the last 30 days. Feeds or the API may fail individually; the updater logs a
+warning and carries on with whatever it could fetch.
 
 **Feeds watched** (free, no API keys): The Hacker News, Bleeping Computer, Ars Technica, The Register, Schneier on Security, Threatpost, CyberScoop — plus the **OSV.dev** CVE API for AI-adjacent vulnerabilities.
 
@@ -117,7 +128,9 @@ The dashboard doesn't wait for some human to hand-feed it (humans are unreliable
 - Dedupes by stable ID **and** title similarity (so two papers covering the same breach become one).
 - Recomputes threat level, incident counts, and company valuations from funding-round headlines.
 
-Trigger it manually anytime from the **Actions** tab → *Update Data* → *Run workflow*.
+Trigger it manually anytime from the **Actions** tab → *Update Data* → *Run workflow*. That single run refreshes the data **and** republishes the site.
+
+A separate *Deploy to GitHub Pages* workflow still exists for ordinary human pushes (code, docs, design changes). Both workflows share a `pages` concurrency group so they never publish over each other at the same time.
 
 ---
 

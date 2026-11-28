@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 5,
+      "incidents_count": 3,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 5,
+      "incidents_count": 2,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -35,7 +35,7 @@
       "market_share": 13,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 5,
+      "incidents_count": 4,
       "city": "London",
       "coords": [
         -0.13,
@@ -49,7 +49,7 @@
       "market_share": 10,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 0,
+      "incidents_count": 2,
       "city": "Menlo Park",
       "coords": [
         -122.19,
@@ -287,6 +287,45 @@
       ]
     },
     {
+      "severity": "HIGH",
+      "date": "2026-11-17",
+      "title": "CVE: GHSA-j7qq-vr8c-xvw3 - MLflow CrewAI autologging records LLM provider API keys in logged trace spans",
+      "summary": "### Summary `mlflow.crewai.autolog()` leaks CrewAI LLM provider API keys into MLflow trace telemetry. When a CrewAI `Agent` is instrumented with MLflow autologging, MLflow serializes the agent's `__dict__` and converts its fields to strings. The `llm` field contains the CrewAI LLM object, whose stri",
+      "source": "github.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai",
+        "autonomous-ai",
+        "supply-chain",
+        "ai-defense"
+      ],
+      "id": "2026-11-17-cve-ghsa-j7qq-vr8c-xvw3-mlflow-crewai-autologging-records-llm-provider-api-keys-"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-11-17",
+      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer deserialization importing caller-placed ",
+      "summary": "## Summary MLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtains a request-controlle",
+      "source": "github.com",
+      "company": "Meta AI",
+      "tags": [
+        "supply-chain",
+        "market-impact",
+        "meta-ai"
+      ],
+      "id": "2026-11-17-cve-ghsa-26p8-2jq9-3vq9-mlflow-vulnerable-to-remote-code-execution-on-unauthenti"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-11-17",
+      "title": "CVE: GHSA-m65p-9j7q-6w33 - MLflow vulnerable to arbitrary file read on unauthenticated servers via prompt model version source",
+      "summary": "### Summary On MLflow tracking servers running without authentication, which is the default for mlflow server, a remote attacker can read arbitrary files from the server’s filesystem by creating a model version tagged as a prompt whose source is a schemeless local path. The fix for CVE-2026-2614 in ",
+      "source": "github.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-11-17-cve-ghsa-m65p-9j7q-6w33-mlflow-vulnerable-to-arbitrary-file-read-on-unauthentica"
+    },
+    {
       "id": "2026-11-16-google-finds-hackers-using-ai-agents-to-build-and-run-exploits-from-software-pat",
       "severity": "CRITICAL",
       "date": "2026-11-16",
@@ -349,6 +388,81 @@
         "autonomous-ai",
         "google-deepmind"
       ]
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-11-16",
+      "title": "CVE: GHSA-vhcx-3pq2-4fvc - MLFlow path traversal vulnerability",
+      "summary": "A path traversal vulnerability exists in the `extract_archive_to_dir` function within the `mlflow/pyfunc/dbconnect_artifact_cache.py` file of the mlflow/mlflow repository. This vulnerability, present in versions before v3.7.0, arises due to the lack of validation of tar member paths during extractio",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": [],
+      "id": "2026-11-16-cve-ghsa-vhcx-3pq2-4fvc-mlflow-path-traversal-vulnerability"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-11-16",
+      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
+      "summary": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": [],
+      "id": "2026-11-16-cve-ghsa-4qq5-mxxx-m6gg-mlflow-authentication-requirement-bypass-can-allow-a-use"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-11-16",
+      "title": "CVE: GHSA-rvhj-8chj-8v3c - Mlflow: Command Injection when serving models with enable_mlserver=True",
+      "summary": "A command injection vulnerability exists in Mlflow when serving a model with `enable_mlserver=True`. The `model_uri` is embedded directly into a shell command executed via `bash -c` without proper sanitization. If the `model_uri` contains shell metacharacters, such as `$()` or backticks, it allows f",
+      "source": "nvd.nist.gov",
+      "company": "Meta AI",
+      "tags": [
+        "meta-ai"
+      ],
+      "id": "2026-11-16-cve-ghsa-rvhj-8chj-8v3c-mlflow-command-injection-when-serving-models-with-enable"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-11-16",
+      "title": "CVE: GHSA-r23q-823p-vmf7 - MLflow Command Injection vulnerability",
+      "summary": "A command injection vulnerability exists in MLflow's model serving container initialization code, specifically in the `_install_model_dependencies_to_env()` function. When deploying a model with `env_manager=LOCAL`, MLflow reads dependency specifications from the model artifact's `python_env.yaml` f",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": [],
+      "id": "2026-11-16-cve-ghsa-r23q-823p-vmf7-mlflow-command-injection-vulnerability"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-11-16",
+      "title": "CVE: GHSA-f798-qm4r-23r5 - MLflow allowed arbitrary files to be PUT onto the server",
+      "summary": "MLflow allowed arbitrary files to be PUT onto the server.",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": [],
+      "id": "2026-11-16-cve-ghsa-f798-qm4r-23r5-mlflow-allowed-arbitrary-files-to-be-put-onto-the-server"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-11-16",
+      "title": "CVE: GHSA-7qhf-v65m-g5f3 - mlflow: FastAPI job endpoints under `/ajax-api/3.0/jobs/*` are not protected by authentication or authorization",
+      "summary": "In mlflow/mlflow, the FastAPI job endpoints under `/ajax-api/3.0/jobs/*` are not protected by authentication or authorization when the `basic-auth` app is enabled. This vulnerability affects the latest version of the repository. If job execution is enabled (`MLFLOW_SERVER_ENABLE_JOB_EXECUTION=true`)",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": [
+        "privacy",
+        "data-exposure"
+      ],
+      "id": "2026-11-16-cve-ghsa-7qhf-v65m-g5f3-mlflow-fastapi-job-endpoints-under-ajax-api-3-0-jobs-are"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-11-16",
+      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
+      "summary": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": [],
+      "id": "2026-11-16-cve-ghsa-59v3-898r-qwhj-mlflow-server-side-request-forgery-ssrf"
     },
     {
       "id": "2026-11-15-cursor-says-stolen-fireworks-ai-key-led-to-trojanized-claude-code-extension-inci",
@@ -478,126 +592,6 @@
       "tags": [
         "autonomous-ai"
       ]
-    },
-    {
-      "id": "2026-11-09-claude-code-is-accidentally-exposing-secrets-all-over-github",
-      "severity": "HIGH",
-      "date": "2026-11-09",
-      "title": "Claude Code is accidentally exposing secrets all over GitHub",
-      "summary": "\"Do not ask again\" prompt leads to passwords, API keys, and more being shared.",
-      "source": "arstechnica.com",
-      "company": "Anthropic",
-      "tags": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "2026-11-07-claude-code-s-don-t-ask-again-file-exposes-passwords-and-keys-in-1-122-public-co",
-      "severity": "HIGH",
-      "date": "2026-11-07",
-      "title": "Claude Code's “Don't Ask Again” File Exposes Passwords and Keys in 1,122 Public Copies on GitHub",
-      "summary": "Passwords and API keys that developers typed into commands they approved in Claude Code are sitting in public GitHub repositories, where anyone can read them. When a user selects \"Yes, and don't ask again,\" Anthropic's AI coding assistant can save the command, word-for-word, including the secret, in",
-      "source": "thehackernews.com",
-      "company": "Anthropic",
-      "tags": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "2026-11-06-openai-launches-gpt-6-cyber-after-ai-helps-find-81-firefox-flaws-948-linux-explo",
-      "severity": "CRITICAL",
-      "date": "2026-11-06",
-      "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits",
-      "summary": "OpenAI on Thursday unveiled GPT‑6 Cyber, which it described as a major step forward in security research that brings together stronger cybersecurity capabilities with a step-change improvement in model alignment. The new model is \"more capable at finding and fixing vulnerabilities, and far more reli",
-      "source": "thehackernews.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "id": "2026-11-06-chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers",
-      "severity": "HIGH",
-      "date": "2026-11-06",
-      "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-      "summary": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
-      "source": "arstechnica.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
-    },
-    {
-      "id": "2026-11-05-cert-in-flags-ai-driven-attacks-as-backdoored-artex-exposes-62-consoles-to-root-",
-      "severity": "HIGH",
-      "date": "2026-11-05",
-      "title": "CERT-In Flags AI-Driven Attacks as Backdoored ARTEX Exposes 62 Consoles to Root Access",
-      "summary": "The Indian Computer Emergency Response Team (CERT-In) has disclosed that an artificial intelligence (AI)-assisted threat actor it tracks as Crafty Falcon is targeting organizations in the Banking, Financial Services, and Insurance (BFSI) sectors in the country. Describing the threat as active and on",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "backdoor"
-      ]
-    },
-    {
-      "id": "2026-11-05-researchers-bypass-chatgpt-lockdown-mode-to-exfiltrate-chats-without-user-intera",
-      "severity": "CRITICAL",
-      "date": "2026-11-05",
-      "title": "Researchers Bypass ChatGPT Lockdown Mode to Exfiltrate Chats Without User Interaction",
-      "summary": "Cybersecurity researchers have disclosed details of a now-patched vulnerability that could be exploited to bypass Lockdown Mode protections in OpenAI ChatGPT. Lockdown Mode was introduced by the artificial intelligence (AI) company in June 2026 as an optional setting to minimize data exfiltration ri",
-      "source": "thehackernews.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "id": "2026-11-05-openai-ai-pipeline-generates-948-linux-root-escalation-exploits-in-30-hour-run",
-      "severity": "CRITICAL",
-      "date": "2026-11-05",
-      "title": "OpenAI AI Pipeline Generates 948 Linux Root Escalation Exploits in 30-Hour Run",
-      "summary": "OpenAI on Wednesday detailed a pipeline that employed an upcoming cyber-focused artificial intelligence (AI) model to validate and patch 948 local privilege escalation vulnerabilities in Linux for $1.2 million in API costs. \"Our prototype identified and analyzed 2,308 candidate Linux kernel findings",
-      "source": "thehackernews.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "id": "2026-11-05-anthropic-won-t-fix-a-claude-dispatch-flaw-that-could-let-attackers-execute-remo",
-      "severity": "MODERATE",
-      "date": "2026-11-05",
-      "title": "Anthropic won't fix a Claude Dispatch flaw that could let attackers execute remote commands across corporate boundaries",
-      "summary": "From EOP to RCE in six simple steps",
-      "source": "theregister.com",
-      "company": "Anthropic",
-      "tags": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "2026-11-03-chainstack-reports-production-systems-breach-exposing-customer-data-and-password",
-      "severity": "CRITICAL",
-      "date": "2026-11-03",
-      "title": "Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes",
-      "summary": "Blockchain infrastructure provider Chainstack on Tuesday disclosed that it was targeted in a cyber attack that allowed an unauthorized party to gain access to some parts of its infrastructure. The incident is assessed to be part of a large-scale, artificial intelligence (AI)-powered attack campaign ",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-11-03-google-warns-llmjacking-attacks-are-costing-some-enterprises-up-to-1-million-in-",
-      "severity": "HIGH",
-      "date": "2026-11-03",
-      "title": "Google Warns LLMjacking Attacks Are Costing Some Enterprises Up to $1 Million in Cloud Charges",
-      "summary": "Google on Monday warned that threat actors are hijacking enterprise access to Large Language Models (LLMs) to fraudulently leverage expensive computing resources and AI services. The tactic is called LLMjacking, a form of resource hijacking adapted for the LLM era, where an attacker obtains an API k",
-      "source": "thehackernews.com",
-      "company": "Google DeepMind",
-      "tags": [
-        "misconfiguration",
-        "data-exposure",
-        "google-deepmind"
-      ]
     }
   ],
   "threat_level": {
@@ -607,7 +601,7 @@
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 19,
+    "critical_incidents": 18,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }

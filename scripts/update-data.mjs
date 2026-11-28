@@ -20,6 +20,7 @@ const AI_KEYWORDS = [
   'openai', 'anthropic', 'claude', 'gpt', 'deepmind', 'gemini', 'meta ai',
   'xai', 'grok', 'mistral', 'glm', 'moonshot', 'hugging face', 'artificial intelligence',
   'ai agent', 'ai model', 'llm', 'large language model', 'ai chatbot', 'artificial-intelligence',
+  'pytorch', 'torch', 'tensorflow', 'transformers', 'langchain', 'mlflow', 'machine learning',
 ]
 
 const SEVERITY_RULES = [
@@ -112,38 +113,51 @@ async function fetchFeed(url) {
   }
 }
 
-async function fetchOSV() {
+const OSV_PACKAGES = [
+  { name: 'torch', ecosystem: 'PyPI' },
+  { name: 'tensorflow', ecosystem: 'PyPI' },
+  { name: 'transformers', ecosystem: 'PyPI' },
+  { name: 'langchain', ecosystem: 'PyPI' },
+  { name: 'openai', ecosystem: 'PyPI' },
+  { name: 'anthropic', ecosystem: 'PyPI' },
+  { name: 'mlflow', ecosystem: 'PyPI' },
+]
+
+async function queryOSV(pkg) {
   try {
     const res = await fetch('https://api.osv.dev/v1/query', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({
-        ecosystem: 'PyPI',
-        query: '',
-        page_size: 50,
-      }),
+      body: JSON.stringify({ package: pkg }),
       signal: AbortSignal.timeout(30000),
     })
     if (!res.ok) return []
     const data = await res.json()
-    const vulns = Array.isArray(data) ? data : []
-    const aiPackages = ['torch', 'tensorflow', 'transformers', 'langchain', 'openai', 'anthropic', 'mlflow']
-    return vulns
-      .filter((v) => {
-        const packages = (v.packages || []).map((p) => p.package?.name || '').join(' ')
-        const summary = `${v.summary} `.toLowerCase()
-        return aiPackages.some((p) => packages.toLowerCase().includes(p) || summary.includes(p))
-      })
-      .map((v) => ({
-        title: `CVE: ${v.id} - ${v.summary || 'vulnerability'}`.slice(0, 160),
-        description: v.details || v.summary || '',
-        link: v.references?.[0]?.url || `https://osv.dev/vulnerability/${v.id}`,
-        date: v.modified ? new Date(v.modified) : new Date(),
-      }))
+    return Array.isArray(data.vulns) ? data.vulns : []
   } catch (err) {
-    console.warn(`[SKYNET] OSV errored: ${err.message}`)
+    console.warn(`[SKYNET] OSV query for ${pkg.name} errored: ${err.message}`)
     return []
   }
+}
+
+async function fetchOSV() {
+  const results = await Promise.all(OSV_PACKAGES.map(queryOSV))
+  const byId = new Map()
+  for (const vuln of results.flat()) {
+    if (vuln?.id) byId.set(vuln.id, vuln)
+  }
+  const latest = [...byId.values()]
+    .filter((v) => v.modified && Date.now() - new Date(v.modified).getTime() <= 30 * 24 * 3600e3)
+    .sort((a, b) => new Date(b.modified) - new Date(a.modified))
+    .slice(0, 12)
+
+  console.log(`[SKYNET] OSV: ${byId.size} vulnerabilities found, ${latest.length} recent`)
+  return latest.map((v) => ({
+    title: `CVE: ${v.id} - ${v.summary || 'vulnerability'}`.slice(0, 160),
+    description: v.details || v.summary || '',
+    link: v.references?.[0]?.url || `https://osv.dev/vulnerability/${v.id}`,
+    date: new Date(v.modified),
+  }))
 }
 
 function isAIRelevant(text) {
