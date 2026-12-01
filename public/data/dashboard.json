@@ -63,7 +63,7 @@
       "market_share": 2,
       "valuation_b": 50,
       "threat_score": "LOW",
-      "incidents_count": 3,
+      "incidents_count": 2,
       "city": "Palo Alto",
       "coords": [
         -122.14,
@@ -114,6 +114,29 @@
     }
   ],
   "incidents": [
+    {
+      "severity": "HIGH",
+      "date": "2026-11-30",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "model-leak",
+        "backdoor"
+      ],
+      "id": "2026-11-30-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-specific-hardware"
+    },
+    {
+      "severity": "LOW",
+      "date": "2026-11-30",
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects hav",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-11-30-threatbook-kills-open-source-version-of-cyberstrikeai-after-hackers-use-it-to-au"
+    },
     {
       "id": "2026-11-27-switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-o",
       "severity": "CRITICAL",
@@ -567,36 +590,11 @@
         "privacy",
         "data-exposure"
       ]
-    },
-    {
-      "id": "2026-11-10-grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spac",
-      "severity": "HIGH",
-      "date": "2026-11-10",
-      "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-      "summary": "Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them.",
-      "source": "arstechnica.com",
-      "company": "xAI",
-      "tags": [
-        "autonomous-ai",
-        "xai"
-      ]
-    },
-    {
-      "id": "2026-11-09-taiwan-based-hacker-used-bossai-ai-agents-to-steal-taipei-emergency-dispatch-rec",
-      "severity": "MODERATE",
-      "date": "2026-11-09",
-      "title": "Taiwan-Based Hacker Used BOSSAI AI Agents to Steal Taipei Emergency Dispatch Records",
-      "summary": "A single attacker using AI agents pulled emergency dispatch records covering seven Taipei districts, researchers at Acronis's Threat Research Unit said last week. The agents also found a Taipei fire department platform exposing patient data from 2018, including ECG readings and ambulance video foota",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators"
+    "last_incident": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware"
   },
   "market_stats": {
     "companies_tracked": 8,
