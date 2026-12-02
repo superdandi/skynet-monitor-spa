@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 3,
+      "incidents_count": 4,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 2,
+      "incidents_count": 4,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -49,7 +49,7 @@
       "market_share": 10,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 2,
+      "incidents_count": 3,
       "city": "Menlo Park",
       "coords": [
         -122.19,
@@ -63,7 +63,7 @@
       "market_share": 2,
       "valuation_b": 50,
       "threat_score": "LOW",
-      "incidents_count": 2,
+      "incidents_count": 0,
       "city": "Palo Alto",
       "coords": [
         -122.14,
@@ -115,6 +115,69 @@
   ],
   "incidents": [
     {
+      "severity": "CRITICAL",
+      "date": "2026-12-01",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine o",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic"
+      ],
+      "id": "2026-12-01-google-and-anthropic-ai-found-an-18-year-old-uefi-flaw-that-can-bypass-secure-bo"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-12-01",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic",
+      "source": "thehackernews.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai",
+        "autonomous-ai",
+        "supply-chain"
+      ],
+      "id": "2026-12-01-docker-sandboxes-flaw-lets-malicious-ai-agent-kit-updates-steal-developers-api-k"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-01",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "supply-chain"
+      ],
+      "id": "2026-12-01-hackers-flood-hugging-face-and-github-with-5-000-fake-game-cheat-malware-lures"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-01",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quan",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic"
+      ],
+      "id": "2026-12-01-claude-ai-finds-quantum-attack-on-ml-kem-and-ml-dsa-math-but-it-is-far-from-prac"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-01",
+      "title": "CVE: GHSA-wqmh-qccw-pqwf - MLflow FileStore trace IDs allow path traversal and arbitrary file writes",
+      "summary": "MLflow 3.17.1 and earlier contains a path traversal vulnerability in the FileStore tracking backend that allows unauthenticated attackers to control filesystem paths by submitting a crafted trace ID containing traversal sequences to the POST /api/3.0/mlflow/traces endpoint. Attackers can exploit Fil",
+      "source": "nvd.nist.gov",
+      "company": "Meta AI",
+      "tags": [
+        "meta-ai"
+      ],
+      "id": "2026-12-01-cve-ghsa-wqmh-qccw-pqwf-mlflow-filestore-trace-ids-allow-path-traversal-and-arbi"
+    },
+    {
+      "id": "2026-11-30-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-specific-hardware",
       "severity": "HIGH",
       "date": "2026-11-30",
       "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
@@ -124,18 +187,17 @@
       "tags": [
         "model-leak",
         "backdoor"
-      ],
-      "id": "2026-11-30-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-specific-hardware"
+      ]
     },
     {
+      "id": "2026-11-30-threatbook-kills-open-source-version-of-cyberstrikeai-after-hackers-use-it-to-au",
       "severity": "LOW",
       "date": "2026-11-30",
       "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
       "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects hav",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-11-30-threatbook-kills-open-source-version-of-cyberstrikeai-after-hackers-use-it-to-au"
+      "tags": []
     },
     {
       "id": "2026-11-27-switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-o",
@@ -527,79 +589,16 @@
         "market-impact",
         "data-exposure"
       ]
-    },
-    {
-      "id": "2026-11-12-186-fake-ai-domains-redirect-users-to-clickfix-lures-browser-malware-and-search-",
-      "severity": "HIGH",
-      "date": "2026-11-12",
-      "title": "186 Fake AI Domains Redirect Users to ClickFix Lures, Browser Malware, and Search Hijackers",
-      "summary": "Cybersecurity researchers have found that lookalike domains masquerading as artificial intelligence (AI) tools are being used to serve ClickFix-style lures, browser-hijacking malware, and a set of extensions that hijack user searches. This delivery pattern has been codenamed TypoPrompting by Island.",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-11-11-microsoft-researchers-show-ai-agents-can-be-backdoored-by-editing-fewer-than-10-",
-      "severity": "HIGH",
-      "date": "2026-11-11",
-      "title": "Microsoft Researchers Show AI Agents Can Be Backdoored by Editing Fewer Than 10 Neurons",
-      "summary": "An AI model can be given a hidden backdoor by editing fewer than 10 of its rarely used neurons, without retraining the model, Microsoft researchers have shown. When a chosen trigger appears, the model outputs an attacker's command, which an agent using that model would run with the agent's own permi",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai",
-        "model-leak",
-        "backdoor"
-      ]
-    },
-    {
-      "id": "2026-11-11-over-35-000-grok-built-apps-exposed-online-some-leaking-confidential-data-and-pa",
-      "severity": "HIGH",
-      "date": "2026-11-11",
-      "title": "Over 35,000 Grok-Built Apps Exposed Online, Some Leaking Confidential Data and Passwords",
-      "summary": "Of the 37,571 Grok-built apps that security company Claroc found online, 35,578 were open to anyone without a sign-in, the researchers said yesterday. They included 24 apps built by staff at the social network X and at SpaceXSI, the company that makes the Grok AI assistant. Most of the open apps wer",
-      "source": "thehackernews.com",
-      "company": "xAI",
-      "tags": [
-        "data-exposure",
-        "xai"
-      ]
-    },
-    {
-      "id": "2026-11-11-hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks",
-      "severity": "HIGH",
-      "date": "2026-11-11",
-      "title": "Hackers use AntiFox AI agents in AWS credential-theft attacks",
-      "summary": "Attackers are using Alibaba Cloud to host self-managed instances of AntiFox, an open-source agentic penetration testing platform, to target web services and AWS environments. [...]",
-      "source": "bleepingcomputer.com",
-      "company": "xAI",
-      "tags": [
-        "autonomous-ai",
-        "xai"
-      ]
-    },
-    {
-      "id": "2026-11-10-fireworks-ai-gets-burned-twice-as-customer-data-exposure-widens",
-      "severity": "CRITICAL",
-      "date": "2026-11-10",
-      "title": "Fireworks AI gets burned twice as customer data exposure widens",
-      "summary": "Inference biz pins latest breach on cloud provider and LLMJacking miscreants",
-      "source": "theregister.com",
-      "company": null,
-      "tags": [
-        "privacy",
-        "data-exposure"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware"
+    "last_incident": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 18,
+    "critical_incidents": 19,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
