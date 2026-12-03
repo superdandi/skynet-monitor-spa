@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 4,
+      "incidents_count": 5,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 4,
+      "incidents_count": 2,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -116,6 +116,41 @@
   "incidents": [
     {
       "severity": "CRITICAL",
+      "date": "2026-12-02",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shell",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-02-microsoft-details-ai-assisted-isp-attack-that-compromised-three-peer-servers-in-"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-02",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-02-autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-02",
+      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+      "summary": "And seven other orgs likely fell victim to similar attacks, too",
+      "source": "theregister.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-02-it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isp-s-ser"
+    },
+    {
+      "id": "2026-12-01-google-and-anthropic-ai-found-an-18-year-old-uefi-flaw-that-can-bypass-secure-bo",
+      "severity": "CRITICAL",
       "date": "2026-12-01",
       "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
       "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine o",
@@ -123,10 +158,10 @@
       "company": "Anthropic",
       "tags": [
         "anthropic"
-      ],
-      "id": "2026-12-01-google-and-anthropic-ai-found-an-18-year-old-uefi-flaw-that-can-bypass-secure-bo"
+      ]
     },
     {
+      "id": "2026-12-01-docker-sandboxes-flaw-lets-malicious-ai-agent-kit-updates-steal-developers-api-k",
       "severity": "MODERATE",
       "date": "2026-12-01",
       "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
@@ -137,10 +172,10 @@
         "openai",
         "autonomous-ai",
         "supply-chain"
-      ],
-      "id": "2026-12-01-docker-sandboxes-flaw-lets-malicious-ai-agent-kit-updates-steal-developers-api-k"
+      ]
     },
     {
+      "id": "2026-12-01-hackers-flood-hugging-face-and-github-with-5-000-fake-game-cheat-malware-lures",
       "severity": "HIGH",
       "date": "2026-12-01",
       "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
@@ -149,10 +184,10 @@
       "company": null,
       "tags": [
         "supply-chain"
-      ],
-      "id": "2026-12-01-hackers-flood-hugging-face-and-github-with-5-000-fake-game-cheat-malware-lures"
+      ]
     },
     {
+      "id": "2026-12-01-claude-ai-finds-quantum-attack-on-ml-kem-and-ml-dsa-math-but-it-is-far-from-prac",
       "severity": "HIGH",
       "date": "2026-12-01",
       "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
@@ -161,10 +196,10 @@
       "company": "Anthropic",
       "tags": [
         "anthropic"
-      ],
-      "id": "2026-12-01-claude-ai-finds-quantum-attack-on-ml-kem-and-ml-dsa-math-but-it-is-far-from-prac"
+      ]
     },
     {
+      "id": "2026-12-01-cve-ghsa-wqmh-qccw-pqwf-mlflow-filestore-trace-ids-allow-path-traversal-and-arbi",
       "severity": "CRITICAL",
       "date": "2026-12-01",
       "title": "CVE: GHSA-wqmh-qccw-pqwf - MLflow FileStore trace IDs allow path traversal and arbitrary file writes",
@@ -173,8 +208,19 @@
       "company": "Meta AI",
       "tags": [
         "meta-ai"
+      ]
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-01",
+      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "summary": "Security safeguards were disabled for the test, but the models are evolving fast",
+      "source": "theregister.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai"
       ],
-      "id": "2026-12-01-cve-ghsa-wqmh-qccw-pqwf-mlflow-filestore-trace-ids-allow-path-traversal-and-arbi"
+      "id": "2026-12-01-openai-s-latest-models-compromised-a-network-simulation-without-human-help-or-a-"
     },
     {
       "id": "2026-11-30-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-specific-hardware",
@@ -538,62 +584,11 @@
         "privacy",
         "data-exposure"
       ]
-    },
-    {
-      "id": "2026-11-16-cve-ghsa-59v3-898r-qwhj-mlflow-server-side-request-forgery-ssrf",
-      "severity": "MODERATE",
-      "date": "2026-11-16",
-      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
-      "summary": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
-      "source": "nvd.nist.gov",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-11-15-cursor-says-stolen-fireworks-ai-key-led-to-trojanized-claude-code-extension-inci",
-      "severity": "CRITICAL",
-      "date": "2026-11-15",
-      "title": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
-      "summary": "The compromise of Anthropic's official Claude Code extension on Cursor's extension marketplace was the result of the theft of an access key that was exposed in the wake of a breach targeting Fireworks AI. \"An attacker obtained an access key we had issued to Fireworks,\" Cursor said in a Friday update",
-      "source": "thehackernews.com",
-      "company": "Anthropic",
-      "tags": [
-        "anthropic",
-        "market-impact",
-        "data-exposure"
-      ]
-    },
-    {
-      "id": "2026-11-14-cursor-confirms-security-breach-led-to-malicious-claude-code-extension",
-      "severity": "CRITICAL",
-      "date": "2026-11-14",
-      "title": "Cursor confirms security breach led to malicious Claude Code extension",
-      "summary": "Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]",
-      "source": "bleepingcomputer.com",
-      "company": "Anthropic",
-      "tags": [
-        "market-impact",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "2026-11-13-how-one-ai-agent-exposed-five-critical-enterprise-security-gaps",
-      "severity": "CRITICAL",
-      "date": "2026-11-13",
-      "title": "How one AI agent exposed five critical enterprise security gaps",
-      "summary": "An AI agent built to automate invoice processing could be manipulated into changing vendor bank details through a malicious email, without triggering traditional security alerts. Token Security examines five critical AI agent security gaps and shares practical guidance from industry security leaders",
-      "source": "bleepingcomputer.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai",
-        "market-impact",
-        "data-exposure"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
+    "last_incident": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes"
   },
   "market_stats": {
     "companies_tracked": 8,
