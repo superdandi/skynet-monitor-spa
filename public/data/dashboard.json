@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-03-fake-mcp-servers-on-github-target-claude-and-cursor-users-with-crypto-stealing-m",
       "severity": "HIGH",
       "date": "2026-12-03",
       "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
@@ -124,10 +125,10 @@
       "tags": [
         "autonomous-ai",
         "anthropic"
-      ],
-      "id": "2026-12-03-fake-mcp-servers-on-github-target-claude-and-cursor-users-with-crypto-stealing-m"
+      ]
     },
     {
+      "id": "2026-12-03-autonomous-ai-hacker-targets-perplexity-reportedly-breaches-two-other-companies",
       "severity": "CRITICAL",
       "date": "2026-12-03",
       "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
@@ -136,8 +137,7 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-03-autonomous-ai-hacker-targets-perplexity-reportedly-breaches-two-other-companies"
+      ]
     },
     {
       "id": "2026-12-02-microsoft-details-ai-assisted-isp-attack-that-compromised-three-peer-servers-in-",
