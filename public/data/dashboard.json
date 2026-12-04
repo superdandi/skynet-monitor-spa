@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 2,
+      "incidents_count": 3,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -115,16 +115,42 @@
   ],
   "incidents": [
     {
+      "severity": "HIGH",
+      "date": "2026-12-03",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poin",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "autonomous-ai",
+        "anthropic"
+      ],
+      "id": "2026-12-03-fake-mcp-servers-on-github-target-claude-and-cursor-users-with-crypto-stealing-m"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-03",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attem",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-03-autonomous-ai-hacker-targets-perplexity-reportedly-breaches-two-other-companies"
+    },
+    {
+      "id": "2026-12-02-microsoft-details-ai-assisted-isp-attack-that-compromised-three-peer-servers-in-",
       "severity": "CRITICAL",
       "date": "2026-12-02",
       "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
       "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shell",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-02-microsoft-details-ai-assisted-isp-attack-that-compromised-three-peer-servers-in-"
+      "tags": []
     },
     {
+      "id": "2026-12-02-autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
       "severity": "HIGH",
       "date": "2026-12-02",
       "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
@@ -133,10 +159,10 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-02-autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials"
+      ]
     },
     {
+      "id": "2026-12-02-it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isp-s-ser",
       "severity": "CRITICAL",
       "date": "2026-12-02",
       "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
@@ -145,8 +171,7 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-02-it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isp-s-ser"
+      ]
     },
     {
       "id": "2026-12-01-google-and-anthropic-ai-found-an-18-year-old-uefi-flaw-that-can-bypass-secure-bo",
@@ -211,6 +236,7 @@
       ]
     },
     {
+      "id": "2026-12-01-openai-s-latest-models-compromised-a-network-simulation-without-human-help-or-a-",
       "severity": "CRITICAL",
       "date": "2026-12-01",
       "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
@@ -219,8 +245,7 @@
       "company": "OpenAI",
       "tags": [
         "openai"
-      ],
-      "id": "2026-12-01-openai-s-latest-models-compromised-a-network-simulation-without-human-help-or-a-"
+      ]
     },
     {
       "id": "2026-11-30-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-specific-hardware",
@@ -561,39 +586,16 @@
       "source": "nvd.nist.gov",
       "company": null,
       "tags": []
-    },
-    {
-      "id": "2026-11-16-cve-ghsa-f798-qm4r-23r5-mlflow-allowed-arbitrary-files-to-be-put-onto-the-server",
-      "severity": "MODERATE",
-      "date": "2026-11-16",
-      "title": "CVE: GHSA-f798-qm4r-23r5 - MLflow allowed arbitrary files to be PUT onto the server",
-      "summary": "MLflow allowed arbitrary files to be PUT onto the server.",
-      "source": "nvd.nist.gov",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-11-16-cve-ghsa-7qhf-v65m-g5f3-mlflow-fastapi-job-endpoints-under-ajax-api-3-0-jobs-are",
-      "severity": "HIGH",
-      "date": "2026-11-16",
-      "title": "CVE: GHSA-7qhf-v65m-g5f3 - mlflow: FastAPI job endpoints under `/ajax-api/3.0/jobs/*` are not protected by authentication or authorization",
-      "summary": "In mlflow/mlflow, the FastAPI job endpoints under `/ajax-api/3.0/jobs/*` are not protected by authentication or authorization when the `basic-auth` app is enabled. This vulnerability affects the latest version of the repository. If job execution is enabled (`MLFLOW_SERVER_ENABLE_JOB_EXECUTION=true`)",
-      "source": "nvd.nist.gov",
-      "company": null,
-      "tags": [
-        "privacy",
-        "data-exposure"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes"
+    "last_incident": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 19,
+    "critical_incidents": 20,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
