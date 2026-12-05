@@ -115,6 +115,18 @@
   ],
   "incidents": [
     {
+      "severity": "LOW",
+      "date": "2026-12-04",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-04-vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers"
+    },
+    {
       "id": "2026-12-03-fake-mcp-servers-on-github-target-claude-and-cursor-users-with-crypto-stealing-m",
       "severity": "HIGH",
       "date": "2026-12-03",
@@ -576,21 +588,11 @@
       "tags": [
         "meta-ai"
       ]
-    },
-    {
-      "id": "2026-11-16-cve-ghsa-r23q-823p-vmf7-mlflow-command-injection-vulnerability",
-      "severity": "MODERATE",
-      "date": "2026-11-16",
-      "title": "CVE: GHSA-r23q-823p-vmf7 - MLflow Command Injection vulnerability",
-      "summary": "A command injection vulnerability exists in MLflow's model serving container initialization code, specifically in the `_install_model_dependencies_to_env()` function. When deploying a model with `env_manager=LOCAL`, MLflow reads dependency specifications from the model artifact's `python_env.yaml` f",
-      "source": "nvd.nist.gov",
-      "company": null,
-      "tags": []
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware"
+    "last_incident": "Vibe hacking: AI lowers the bar for tinkerers and attackers"
   },
   "market_stats": {
     "companies_tracked": 8,
