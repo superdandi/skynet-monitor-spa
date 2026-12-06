@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-04-vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers",
       "severity": "LOW",
       "date": "2026-12-04",
       "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
@@ -123,8 +124,7 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-04-vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers"
+      ]
     },
     {
       "id": "2026-12-03-fake-mcp-servers-on-github-target-claude-and-cursor-users-with-crypto-stealing-m",
