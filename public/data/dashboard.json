@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 5,
+      "incidents_count": 6,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -49,7 +49,7 @@
       "market_share": 10,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 3,
+      "incidents_count": 2,
       "city": "Menlo Park",
       "coords": [
         -122.19,
@@ -114,6 +114,30 @@
     }
   ],
   "incidents": [
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-05",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-05-fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-and-critical-infr"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-12-05",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "source": "bleepingcomputer.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai"
+      ],
+      "id": "2026-12-05-anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet"
+    },
     {
       "id": "2026-12-04-vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers",
       "severity": "LOW",
@@ -566,38 +590,16 @@
       "source": "nvd.nist.gov",
       "company": null,
       "tags": []
-    },
-    {
-      "id": "2026-11-16-cve-ghsa-4qq5-mxxx-m6gg-mlflow-authentication-requirement-bypass-can-allow-a-use",
-      "severity": "MODERATE",
-      "date": "2026-11-16",
-      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
-      "summary": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
-      "source": "nvd.nist.gov",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-11-16-cve-ghsa-rvhj-8chj-8v3c-mlflow-command-injection-when-serving-models-with-enable",
-      "severity": "MODERATE",
-      "date": "2026-11-16",
-      "title": "CVE: GHSA-rvhj-8chj-8v3c - Mlflow: Command Injection when serving models with enable_mlserver=True",
-      "summary": "A command injection vulnerability exists in Mlflow when serving a model with `enable_mlserver=True`. The `model_uri` is embedded directly into a shell command executed via `bash -c` without proper sanitization. If the `model_uri` contains shell metacharacters, such as `$()` or backticks, it allows f",
-      "source": "nvd.nist.gov",
-      "company": "Meta AI",
-      "tags": [
-        "meta-ai"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Vibe hacking: AI lowers the bar for tinkerers and attackers"
+    "last_incident": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 20,
+    "critical_incidents": 21,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
