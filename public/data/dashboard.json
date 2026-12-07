@@ -115,6 +115,18 @@
   ],
   "incidents": [
     {
+      "severity": "LOW",
+      "date": "2026-12-06",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [
+        "ai-defense"
+      ],
+      "id": "2026-12-06-fbi-urges-automated-defenses-against-ai-powered-cyberattacks"
+    },
+    {
       "id": "2026-12-05-fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-and-critical-infr",
       "severity": "CRITICAL",
       "date": "2026-12-05",
@@ -580,26 +592,16 @@
         "autonomous-ai",
         "google-deepmind"
       ]
-    },
-    {
-      "id": "2026-11-16-cve-ghsa-vhcx-3pq2-4fvc-mlflow-path-traversal-vulnerability",
-      "severity": "CRITICAL",
-      "date": "2026-11-16",
-      "title": "CVE: GHSA-vhcx-3pq2-4fvc - MLFlow path traversal vulnerability",
-      "summary": "A path traversal vulnerability exists in the `extract_archive_to_dir` function within the `mlflow/pyfunc/dbconnect_artifact_cache.py` file of the mlflow/mlflow repository. This vulnerability, present in versions before v3.7.0, arises due to the lack of validation of tar member paths during extractio",
-      "source": "nvd.nist.gov",
-      "company": null,
-      "tags": []
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+    "last_incident": "FBI urges automated defenses against AI-powered cyberattacks"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 21,
+    "critical_incidents": 20,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
