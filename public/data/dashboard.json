@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-05-fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-and-critical-infr",
       "severity": "CRITICAL",
       "date": "2026-12-05",
       "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -123,10 +124,10 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-05-fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-and-critical-infr"
+      ]
     },
     {
+      "id": "2026-12-05-anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet",
       "severity": "MODERATE",
       "date": "2026-12-05",
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
@@ -135,8 +136,7 @@
       "company": "OpenAI",
       "tags": [
         "openai"
-      ],
-      "id": "2026-12-05-anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet"
+      ]
     },
     {
       "id": "2026-12-04-vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers",
