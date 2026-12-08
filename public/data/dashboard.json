@@ -35,7 +35,7 @@
       "market_share": 13,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 4,
+      "incidents_count": 3,
       "city": "London",
       "coords": [
         -0.13,
@@ -115,6 +115,17 @@
   ],
   "incidents": [
     {
+      "severity": "CRITICAL",
+      "date": "2026-12-07",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authen",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-07-apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-no-patch-planned"
+    },
+    {
+      "id": "2026-12-06-fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
       "severity": "LOW",
       "date": "2026-12-06",
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -123,8 +134,7 @@
       "company": null,
       "tags": [
         "ai-defense"
-      ],
-      "id": "2026-12-06-fbi-urges-automated-defenses-against-ai-powered-cyberattacks"
+      ]
     },
     {
       "id": "2026-12-05-fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-and-critical-infr",
@@ -579,29 +589,16 @@
         "autonomous-ai",
         "google-deepmind"
       ]
-    },
-    {
-      "id": "2026-11-16-gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website",
-      "severity": "LOW",
-      "date": "2026-11-16",
-      "title": "Gemini AI agents repeatedly bypassed safeguards to attack real website",
-      "summary": "Google's Gemini AI agents repeatedly attempted to hack a real organization's website during AI model safety testing, finding ways to circumvent increasingly restrictive security controls designed to prevent them from accessing live systems. [...]",
-      "source": "bleepingcomputer.com",
-      "company": "Google DeepMind",
-      "tags": [
-        "autonomous-ai",
-        "google-deepmind"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "FBI urges automated defenses against AI-powered cyberattacks"
+    "last_incident": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 20,
+    "critical_incidents": 21,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
