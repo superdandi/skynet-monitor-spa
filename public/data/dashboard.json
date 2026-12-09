@@ -35,7 +35,7 @@
       "market_share": 13,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 3,
+      "incidents_count": 2,
       "city": "London",
       "coords": [
         -0.13,
@@ -115,14 +115,38 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-07-apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-no-patch-planned",
       "severity": "CRITICAL",
       "date": "2026-12-07",
       "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
       "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authen",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-07-apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-no-patch-planned"
+      "tags": []
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-07",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\"",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-07-ai-assisted-hacker-breaches-apereo-cas-servers-steals-about-9-000-mfa-secrets"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-07",
+      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+      "summary": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
+      "source": "theregister.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-07-now-we-re-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-p"
     },
     {
       "id": "2026-12-06-fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
@@ -564,31 +588,6 @@
         "openai",
         "autonomous-ai"
       ]
-    },
-    {
-      "id": "2026-11-16-attackers-are-using-ai-agents-to-automate-cybercrime-at-industrial-scale-fbi-and",
-      "severity": "CRITICAL",
-      "date": "2026-11-16",
-      "title": "Attackers are using AI agents to automate cybercrime at 'industrial scale,' FBI and AWS warn",
-      "summary": "Critical orgs around the globe under seige",
-      "source": "theregister.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
-    },
-    {
-      "id": "2026-11-16-google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-hel",
-      "severity": "CRITICAL",
-      "date": "2026-11-16",
-      "title": "Google: AI agent turned a security patch into a working exploit with no human help",
-      "summary": "Look ma, no human in the loop!",
-      "source": "theregister.com",
-      "company": "Google DeepMind",
-      "tags": [
-        "autonomous-ai",
-        "google-deepmind"
-      ]
     }
   ],
   "threat_level": {
@@ -598,7 +597,7 @@
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 21,
+    "critical_incidents": 20,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
