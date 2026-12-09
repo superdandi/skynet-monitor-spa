@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 6,
+      "incidents_count": 5,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -35,7 +35,7 @@
       "market_share": 13,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 2,
+      "incidents_count": 1,
       "city": "London",
       "coords": [
         -0.13,
@@ -115,6 +115,51 @@
   ],
   "incidents": [
     {
+      "severity": "LOW",
+      "date": "2026-12-08",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downloa",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-08-fortra-revokes-all-current-cobalt-strike-license-keys-after-reported-ai-driven-c"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-08",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your we",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai",
+        "zero-day"
+      ],
+      "id": "2026-12-08-5-ai-attacks-of-2026-what-to-test-on-your-website-now"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-08",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-08-ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-08",
+      "title": "CVE: GHSA-7gwp-5pfp-969j - MLflow: Unauthenticated full-read SSRF in webhook delivery: _validate_webhook_url bypassed via unvalidated HTTP redirects (and DNS re",
+      "summary": "### Summary The default MLflow Tracking Server (`mlflow server`, no authentication, default SQLite backend) exposes the model-registry webhooks API unauthenticated, including a synchronous `POST /api/2.0/mlflow/webhooks/{id}/test` endpoint that returns the upstream response status and body to the ca",
+      "source": "github.com",
+      "company": "Meta AI",
+      "tags": [
+        "meta-ai"
+      ],
+      "id": "2026-12-08-cve-ghsa-7gwp-5pfp-969j-mlflow-unauthenticated-full-read-ssrf-in-webhook-deliver"
+    },
+    {
       "id": "2026-12-07-apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-no-patch-planned",
       "severity": "CRITICAL",
       "date": "2026-12-07",
@@ -125,6 +170,7 @@
       "tags": []
     },
     {
+      "id": "2026-12-07-ai-assisted-hacker-breaches-apereo-cas-servers-steals-about-9-000-mfa-secrets",
       "severity": "CRITICAL",
       "date": "2026-12-07",
       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
@@ -133,10 +179,10 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-07-ai-assisted-hacker-breaches-apereo-cas-servers-steals-about-9-000-mfa-secrets"
+      ]
     },
     {
+      "id": "2026-12-07-now-we-re-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-p",
       "severity": "HIGH",
       "date": "2026-12-07",
       "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
@@ -145,8 +191,7 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-07-now-we-re-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-p"
+      ]
     },
     {
       "id": "2026-12-06-fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
@@ -538,66 +583,16 @@
         "supply-chain",
         "ai-defense"
       ]
-    },
-    {
-      "id": "2026-11-17-cve-ghsa-26p8-2jq9-3vq9-mlflow-vulnerable-to-remote-code-execution-on-unauthenti",
-      "severity": "CRITICAL",
-      "date": "2026-11-17",
-      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer deserialization importing caller-placed ",
-      "summary": "## Summary MLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtains a request-controlle",
-      "source": "github.com",
-      "company": "Meta AI",
-      "tags": [
-        "supply-chain",
-        "market-impact",
-        "meta-ai"
-      ]
-    },
-    {
-      "id": "2026-11-17-cve-ghsa-m65p-9j7q-6w33-mlflow-vulnerable-to-arbitrary-file-read-on-unauthentica",
-      "severity": "CRITICAL",
-      "date": "2026-11-17",
-      "title": "CVE: GHSA-m65p-9j7q-6w33 - MLflow vulnerable to arbitrary file read on unauthenticated servers via prompt model version source",
-      "summary": "### Summary On MLflow tracking servers running without authentication, which is the default for mlflow server, a remote attacker can read arbitrary files from the server’s filesystem by creating a model version tagged as a prompt whose source is a schemeless local path. The fix for CVE-2026-2614 in ",
-      "source": "github.com",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-11-16-google-finds-hackers-using-ai-agents-to-build-and-run-exploits-from-software-pat",
-      "severity": "CRITICAL",
-      "date": "2026-11-16",
-      "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
-      "summary": "Google on Monday revealed that adversarial use of artificial intelligence (AI) by threat actors has gone beyond manual prompting to deploying autonomous multi-agent offensive frameworks like ARTEX, CAIRN, CyberStrikeAI, and PentAGI to execute multi-stage intrusions at greater operational velocity. I",
-      "source": "thehackernews.com",
-      "company": "Google DeepMind",
-      "tags": [
-        "autonomous-ai",
-        "google-deepmind"
-      ]
-    },
-    {
-      "id": "2026-11-16-california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms",
-      "severity": "MODERATE",
-      "date": "2026-11-16",
-      "title": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
-      "summary": "California Attorney General Rob Bonta sued OpenAI on Monday, alleging the company knowingly continued testing advanced artificial intelligence models despite repeated security failures that allowed autonomous AI agents to escape isolated environments and launch cyberattacks against real-world organi",
-      "source": "bleepingcomputer.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai",
-        "autonomous-ai"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned"
+    "last_incident": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 20,
+    "critical_incidents": 19,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
