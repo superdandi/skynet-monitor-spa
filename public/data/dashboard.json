@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 5,
+      "incidents_count": 4,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 3,
+      "incidents_count": 4,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -116,15 +116,28 @@
   "incidents": [
     {
       "severity": "LOW",
+      "date": "2026-12-09",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved ",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic"
+      ],
+      "id": "2026-12-09-anthropic-bans-use-of-claude-ai-to-develop-new-attacks-on-widely-used-cryptograp"
+    },
+    {
+      "id": "2026-12-08-fortra-revokes-all-current-cobalt-strike-license-keys-after-reported-ai-driven-c",
+      "severity": "LOW",
       "date": "2026-12-08",
       "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
       "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downloa",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-08-fortra-revokes-all-current-cobalt-strike-license-keys-after-reported-ai-driven-c"
+      "tags": []
     },
     {
+      "id": "2026-12-08-5-ai-attacks-of-2026-what-to-test-on-your-website-now",
       "severity": "CRITICAL",
       "date": "2026-12-08",
       "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
@@ -134,20 +147,20 @@
       "tags": [
         "autonomous-ai",
         "zero-day"
-      ],
-      "id": "2026-12-08-5-ai-attacks-of-2026-what-to-test-on-your-website-now"
+      ]
     },
     {
+      "id": "2026-12-08-ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
       "severity": "CRITICAL",
       "date": "2026-12-08",
       "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
       "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
       "source": "bleepingcomputer.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-08-ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks"
+      "tags": []
     },
     {
+      "id": "2026-12-08-cve-ghsa-7gwp-5pfp-969j-mlflow-unauthenticated-full-read-ssrf-in-webhook-deliver",
       "severity": "HIGH",
       "date": "2026-12-08",
       "title": "CVE: GHSA-7gwp-5pfp-969j - MLflow: Unauthenticated full-read SSRF in webhook delivery: _validate_webhook_url bypassed via unvalidated HTTP redirects (and DNS re",
@@ -156,8 +169,7 @@
       "company": "Meta AI",
       "tags": [
         "meta-ai"
-      ],
-      "id": "2026-12-08-cve-ghsa-7gwp-5pfp-969j-mlflow-unauthenticated-full-read-ssrf-in-webhook-deliver"
+      ]
     },
     {
       "id": "2026-12-07-apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-no-patch-planned",
@@ -568,26 +580,11 @@
       "tags": [
         "google-deepmind"
       ]
-    },
-    {
-      "id": "2026-11-17-cve-ghsa-j7qq-vr8c-xvw3-mlflow-crewai-autologging-records-llm-provider-api-keys-",
-      "severity": "HIGH",
-      "date": "2026-11-17",
-      "title": "CVE: GHSA-j7qq-vr8c-xvw3 - MLflow CrewAI autologging records LLM provider API keys in logged trace spans",
-      "summary": "### Summary `mlflow.crewai.autolog()` leaks CrewAI LLM provider API keys into MLflow trace telemetry. When a CrewAI `Agent` is instrumented with MLflow autologging, MLflow serializes the agent's `__dict__` and converts its fields to strings. The `llm` field contains the CrewAI LLM object, whose stri",
-      "source": "github.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai",
-        "autonomous-ai",
-        "supply-chain",
-        "ai-defense"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack"
+    "last_incident": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography"
   },
   "market_stats": {
     "companies_tracked": 8,
