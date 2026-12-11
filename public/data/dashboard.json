@@ -35,7 +35,7 @@
       "market_share": 13,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 1,
+      "incidents_count": 0,
       "city": "London",
       "coords": [
         -0.13,
@@ -116,6 +116,19 @@
   "incidents": [
     {
       "severity": "LOW",
+      "date": "2026-12-10",
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run di",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-10-hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-using-fake-captchas"
+    },
+    {
+      "id": "2026-12-09-anthropic-bans-use-of-claude-ai-to-develop-new-attacks-on-widely-used-cryptograp",
+      "severity": "LOW",
       "date": "2026-12-09",
       "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
       "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved ",
@@ -123,8 +136,7 @@
       "company": "Anthropic",
       "tags": [
         "anthropic"
-      ],
-      "id": "2026-12-09-anthropic-bans-use-of-claude-ai-to-develop-new-attacks-on-widely-used-cryptograp"
+      ]
     },
     {
       "id": "2026-12-08-fortra-revokes-all-current-cobalt-strike-license-keys-after-reported-ai-driven-c",
@@ -568,23 +580,11 @@
       "source": "thehackernews.com",
       "company": null,
       "tags": []
-    },
-    {
-      "id": "2026-11-17-researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model",
-      "severity": "LOW",
-      "date": "2026-11-17",
-      "title": "Researchers hijack Hugging Face account for popular Kokoro AI model",
-      "summary": "A Lack of ownership verification on the Hugging Face platform allowed researchers to take control of Kokoro, a text-to-speech model used in projects from Google, NVIDIA, AMD, Intel, and Amazon Web Services. [...]",
-      "source": "bleepingcomputer.com",
-      "company": "Google DeepMind",
-      "tags": [
-        "google-deepmind"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography"
+    "last_incident": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs"
   },
   "market_stats": {
     "companies_tracked": 8,
