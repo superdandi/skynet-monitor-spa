@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 4,
+      "incidents_count": 5,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-10-hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-using-fake-captchas",
       "severity": "LOW",
       "date": "2026-12-10",
       "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
@@ -123,8 +124,19 @@
       "company": null,
       "tags": [
         "autonomous-ai"
+      ]
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-12-10",
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker ca",
+      "source": "thehackernews.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai"
       ],
-      "id": "2026-12-10-hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-using-fake-captchas"
+      "id": "2026-12-10-python-library-with-238-million-monthly-downloads-has-unpatched-code-execution-f"
     },
     {
       "id": "2026-12-09-anthropic-bans-use-of-claude-ai-to-develop-new-attacks-on-widely-used-cryptograp",
@@ -567,16 +579,6 @@
       "date": "2026-11-19",
       "title": "ThreatsDay: GPT-6.2 Jailbreak Flaws, BubbleLoader PNG Malware, $500M Ransom Demands + 17 More Stories",
       "summary": "The easiest way to fool someone is to give them something they already expect. A job offer. A message about a service outage. A familiar app. Nothing looks strange at first. And that's the problem. This week's stories show how ordinary things are being used to steal data, spread malware, and get peo",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-11-17-trigram-campaign-impersonates-about-50-ai-and-blockchain-brands-to-target-devs-w",
-      "severity": "LOW",
-      "date": "2026-11-17",
-      "title": "Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers",
-      "summary": "Artificial intelligence (AI), blockchain, and logistics sectors across Europe and the U.S. have emerged as the target of a large-scale, industrialized campaign dubbed Trigram. \"Trigram is a large-scale campaign that impersonates about 50 brands in the blockchain and AI sectors, to trick developers i",
       "source": "thehackernews.com",
       "company": null,
       "tags": []
