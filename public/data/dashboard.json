@@ -115,6 +115,18 @@
   ],
   "incidents": [
     {
+      "severity": "LOW",
+      "date": "2026-12-11",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, ",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-11-inside-pentera-apps-how-an-ai-agent-reasons-through-an-attack"
+    },
+    {
       "id": "2026-12-10-hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-using-fake-captchas",
       "severity": "LOW",
       "date": "2026-12-10",
@@ -127,6 +139,7 @@
       ]
     },
     {
+      "id": "2026-12-10-python-library-with-238-million-monthly-downloads-has-unpatched-code-execution-f",
       "severity": "MODERATE",
       "date": "2026-12-10",
       "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
@@ -135,8 +148,7 @@
       "company": "OpenAI",
       "tags": [
         "openai"
-      ],
-      "id": "2026-12-10-python-library-with-238-million-monthly-downloads-has-unpatched-code-execution-f"
+      ]
     },
     {
       "id": "2026-12-09-anthropic-bans-use-of-claude-ai-to-develop-new-attacks-on-widely-used-cryptograp",
@@ -572,21 +584,11 @@
       "tags": [
         "ransomware"
       ]
-    },
-    {
-      "id": "2026-11-19-threatsday-gpt-6-2-jailbreak-flaws-bubbleloader-png-malware-500m-ransom-demands-",
-      "severity": "HIGH",
-      "date": "2026-11-19",
-      "title": "ThreatsDay: GPT-6.2 Jailbreak Flaws, BubbleLoader PNG Malware, $500M Ransom Demands + 17 More Stories",
-      "summary": "The easiest way to fool someone is to give them something they already expect. A job offer. A message about a service outage. A familiar app. Nothing looks strange at first. And that's the problem. This week's stories show how ordinary things are being used to steal data, spread malware, and get peo",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs"
+    "last_incident": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack"
   },
   "market_stats": {
     "companies_tracked": 8,
