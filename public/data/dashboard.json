@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-12-ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
       "severity": "LOW",
       "date": "2026-12-12",
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
@@ -123,8 +124,7 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-12-ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
+      ]
     },
     {
       "id": "2026-12-11-inside-pentera-apps-how-an-ai-agent-reasons-through-an-attack",
