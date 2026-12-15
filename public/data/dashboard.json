@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 5,
+      "incidents_count": 6,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -114,6 +114,19 @@
     }
   ],
   "incidents": [
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-14",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been",
+      "source": "thehackernews.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai",
+        "backdoor"
+      ],
+      "id": "2026-12-14-attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-"
+    },
     {
       "id": "2026-12-12-ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
       "severity": "LOW",
@@ -571,24 +584,11 @@
       "source": "thehackernews.com",
       "company": null,
       "tags": []
-    },
-    {
-      "id": "2026-11-20-china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day",
-      "severity": "CRITICAL",
-      "date": "2026-11-20",
-      "title": "China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server",
-      "summary": "'Agents kept adapting for nearly a full day without human direction,' Amazon CISO said",
-      "source": "theregister.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai",
-        "zero-day"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
+    "last_incident": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
   },
   "market_stats": {
     "companies_tracked": 8,
