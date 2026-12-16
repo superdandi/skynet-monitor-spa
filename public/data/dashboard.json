@@ -115,6 +115,18 @@
   ],
   "incidents": [
     {
+      "severity": "CRITICAL",
+      "date": "2026-12-15",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication con",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steals-configs-in-six"
+    },
+    {
       "id": "2026-12-14-attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-",
       "severity": "CRITICAL",
       "date": "2026-12-14",
@@ -128,14 +140,14 @@
       ]
     },
     {
+      "id": "2026-12-14-zotero-mcp-server-release-hijacked-to-deliver-malware-for-windows-and-macos",
       "severity": "CRITICAL",
       "date": "2026-12-14",
       "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
       "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, ",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-14-zotero-mcp-server-release-hijacked-to-deliver-malware-for-windows-and-macos"
+      "tags": []
     },
     {
       "id": "2026-12-12-ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
@@ -571,24 +583,11 @@
       "tags": [
         "z-ai-glm"
       ]
-    },
-    {
-      "id": "2026-11-21-attackers-ai-agents-found-a-zero-day-in-medical-imaging-software-and-gained-root",
-      "severity": "CRITICAL",
-      "date": "2026-11-21",
-      "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-      "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai",
-        "zero-day"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
+    "last_incident": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
   },
   "market_stats": {
     "companies_tracked": 8,
