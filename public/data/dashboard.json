@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-14-attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-",
       "severity": "CRITICAL",
       "date": "2026-12-14",
       "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
@@ -124,8 +125,17 @@
       "tags": [
         "openai",
         "backdoor"
-      ],
-      "id": "2026-12-14-attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-"
+      ]
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-14",
+      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, ",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-14-zotero-mcp-server-release-hijacked-to-deliver-malware-for-windows-and-macos"
     },
     {
       "id": "2026-12-12-ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
@@ -574,16 +584,6 @@
         "autonomous-ai",
         "zero-day"
       ]
-    },
-    {
-      "id": "2026-11-20-bazuka-android-malware-uses-fake-screen-overlays-to-hide-credential-theft-and-de",
-      "severity": "HIGH",
-      "date": "2026-11-20",
-      "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 202",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
     }
   ],
   "threat_level": {
@@ -593,7 +593,7 @@
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 18,
+    "critical_incidents": 19,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
