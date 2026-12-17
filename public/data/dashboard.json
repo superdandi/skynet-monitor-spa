@@ -137,6 +137,7 @@
       ]
     },
     {
+      "id": "2026-12-16-four-states-sued-ai-companies-citing-8216-reckless-8217-agentic-hacking-spree",
       "severity": "LOW",
       "date": "2026-12-16",
       "title": "Four states sued AI companies, citing &#8216;reckless&#8217; agentic hacking spree",
@@ -146,8 +147,7 @@
       "tags": [
         "openai",
         "autonomous-ai"
-      ],
-      "id": "2026-12-16-four-states-sued-ai-companies-citing-8216-reckless-8217-agentic-hacking-spree"
+      ]
     },
     {
       "id": "2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steals-configs-in-six",
