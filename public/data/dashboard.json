@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 6,
+      "incidents_count": 7,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -91,7 +91,7 @@
       "market_share": 1,
       "valuation_b": null,
       "threat_score": "LOW",
-      "incidents_count": 1,
+      "incidents_count": 0,
       "city": "Beijing",
       "coords": [
         116.44,
@@ -115,6 +115,29 @@
   ],
   "incidents": [
     {
+      "severity": "LOW",
+      "date": "2026-12-16",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-16-allstate-blames-service-disruptions-on-ai-driven-cyberattacks"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-16",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "summary": "Meet 'dynamic weird machine programming'",
+      "source": "theregister.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai"
+      ],
+      "id": "2026-12-16-openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run"
+    },
+    {
+      "id": "2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steals-configs-in-six",
       "severity": "CRITICAL",
       "date": "2026-12-15",
       "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
@@ -123,8 +146,7 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steals-configs-in-six"
+      ]
     },
     {
       "id": "2026-12-14-attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-",
@@ -561,38 +583,16 @@
       "source": "thehackernews.com",
       "company": null,
       "tags": []
-    },
-    {
-      "id": "2026-11-23-i-ve-never-hunted-for-a-software-vulnerability-before-ai-helped-me-find-one-in-s",
-      "severity": "MODERATE",
-      "date": "2026-11-23",
-      "title": "I’ve never hunted for a software vulnerability before. AI helped me find one in six hours.",
-      "summary": "<p> With help from two free AI models, I found and reported a real flaw in a WordPress plugin used by more than 40,000 sites. The unnerving part wasn’t just that it worked — it was how little experience I needed to get there.</p> <p>The post <a href=\"https://cyberscoop.com/finding-software-vulnerabi",
-      "source": "cyberscoop.com",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-11-23-wpide-3-6-4-csrf-nonce-bypass-leading-to-unauthenticated-rce-cve-2026-124251",
-      "severity": "MODERATE",
-      "date": "2026-11-23",
-      "title": "WPIDE ≤ 3.6.4 — CSRF Nonce Bypass Leading to Unauthenticated RCE (CVE-2026-124251)",
-      "summary": "<p>Summary This technical report has been generated with the help of GLM-5.3-Flash. WPIDE&#8217;s 3.6.0 release attempted to remediate CVE-2026-57766 (unauthenticated CSRF, ≤ 3.5.6) by introducing a nonce check, but the check is scoped too narrowly: a security service validates the nonce only when t",
-      "source": "cyberscoop.com",
-      "company": "Z.ai (GLM)",
-      "tags": [
-        "z-ai-glm"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
+    "last_incident": "Allstate blames service disruptions on AI-driven cyberattacks"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 19,
+    "critical_incidents": 20,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
