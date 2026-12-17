@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 7,
+      "incidents_count": 8,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -115,16 +115,17 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-16-allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
       "severity": "LOW",
       "date": "2026-12-16",
       "title": "Allstate blames service disruptions on AI-driven cyberattacks",
       "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
       "source": "bleepingcomputer.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-16-allstate-blames-service-disruptions-on-ai-driven-cyberattacks"
+      "tags": []
     },
     {
+      "id": "2026-12-16-openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run",
       "severity": "CRITICAL",
       "date": "2026-12-16",
       "title": "OpenAI floats a technique that makes exploits become more effective as they run",
@@ -133,8 +134,20 @@
       "company": "OpenAI",
       "tags": [
         "openai"
+      ]
+    },
+    {
+      "severity": "LOW",
+      "date": "2026-12-16",
+      "title": "Four states sued AI companies, citing &#8216;reckless&#8217; agentic hacking spree",
+      "summary": "<p>The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.</p> <p>The post <a href=\"https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/\">Four states sued AI companies, citing &#8216;reckl",
+      "source": "cyberscoop.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai",
+        "autonomous-ai"
       ],
-      "id": "2026-12-16-openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run"
+      "id": "2026-12-16-four-states-sued-ai-companies-citing-8216-reckless-8217-agentic-hacking-spree"
     },
     {
       "id": "2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steals-configs-in-six",
@@ -573,16 +586,6 @@
         "autonomous-ai",
         "zero-day"
       ]
-    },
-    {
-      "id": "2026-11-23-ai-assisted-cyber-attacks-trigger-unauthorized-payments-at-indian-banks-and-fint",
-      "severity": "LOW",
-      "date": "2026-11-23",
-      "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-      "summary": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country. This unsanctioned activity has resulted in unauthorized financial t",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
     }
   ],
   "threat_level": {
