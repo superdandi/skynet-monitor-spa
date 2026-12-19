@@ -115,16 +115,17 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-18-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft",
       "severity": "CRITICAL",
       "date": "2026-12-18",
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
       "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-18-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft"
+      "tags": []
     },
     {
+      "id": "2026-12-18-cve-ghsa-gqch-g4w5-7qcw-mlflow-createmodelversion-source-validation-does-not-che",
       "severity": "HIGH",
       "date": "2026-12-18",
       "title": "CVE: GHSA-gqch-g4w5-7qcw - MLflow: CreateModelVersion source validation does not check READ permission on referenced run_id",
@@ -134,8 +135,7 @@
       "tags": [
         "model-leak",
         "market-impact"
-      ],
-      "id": "2026-12-18-cve-ghsa-gqch-g4w5-7qcw-mlflow-createmodelversion-source-validation-does-not-che"
+      ]
     },
     {
       "id": "2026-12-17-spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat",
