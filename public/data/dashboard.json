@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 8,
+      "incidents_count": 7,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -114,6 +114,29 @@
     }
   ],
   "incidents": [
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-18",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-18-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-18",
+      "title": "CVE: GHSA-gqch-g4w5-7qcw - MLflow: CreateModelVersion source validation does not check READ permission on referenced run_id",
+      "summary": "### Affected / Patched Affected: MLflow deployments using the built-in basic-auth plugin, before 3.15.0. Fixed in **3.15.0** — `CreateModelVersion` now requires READ permission on the source `run_id`/`model_id` (https://github.com/mlflow/mlflow/pull/24293). ### Summary The `_validate_source_run` and",
+      "source": "github.com",
+      "company": null,
+      "tags": [
+        "model-leak",
+        "market-impact"
+      ],
+      "id": "2026-12-18-cve-ghsa-gqch-g4w5-7qcw-mlflow-createmodelversion-source-validation-does-not-che"
+    },
     {
       "id": "2026-12-17-spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat",
       "severity": "CRITICAL",
@@ -558,41 +581,16 @@
       "source": "thehackernews.com",
       "company": null,
       "tags": []
-    },
-    {
-      "id": "2026-11-25-italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks",
-      "severity": "CRITICAL",
-      "date": "2026-11-25",
-      "title": "Italy and Switzerland warn of autonomous AI-driven cyberattacks",
-      "summary": "Swiss and Italian cybersecurity agencies are warning about automated cyberattacks powered by AI agents targeting organizations in the critical infrastructure sector. [...]",
-      "source": "bleepingcomputer.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
-    },
-    {
-      "id": "2026-11-24-openai-and-cisco-unveil-ai-assisted-linux-security-tool-to-block-exploits-before",
-      "severity": "CRITICAL",
-      "date": "2026-11-24",
-      "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-      "summary": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. \"It lets agents write dynamic eBPF controls to shield systems from exploits, giving defenders more time t",
-      "source": "thehackernews.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai",
-        "autonomous-ai"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Spyware maker vibe coded a zero-click exploit in WeChat"
+    "last_incident": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 20,
+    "critical_incidents": 19,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
