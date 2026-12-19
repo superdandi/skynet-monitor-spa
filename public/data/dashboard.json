@@ -115,14 +115,14 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-17-spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat",
       "severity": "CRITICAL",
       "date": "2026-12-17",
       "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
       "summary": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
       "source": "theregister.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-17-spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat"
+      "tags": []
     },
     {
       "id": "2026-12-16-allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
