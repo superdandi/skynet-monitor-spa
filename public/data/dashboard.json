@@ -128,6 +128,7 @@
       ]
     },
     {
+      "id": "2026-12-19-fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
       "severity": "HIGH",
       "date": "2026-12-19",
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -136,8 +137,7 @@
       "company": "OpenAI",
       "tags": [
         "openai"
-      ],
-      "id": "2026-12-19-fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+      ]
     },
     {
       "id": "2026-12-18-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft",
