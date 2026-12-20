@@ -49,7 +49,7 @@
       "market_share": 10,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 2,
+      "incidents_count": 3,
       "city": "Menlo Park",
       "coords": [
         -122.19,
@@ -114,6 +114,19 @@
     }
   ],
   "incidents": [
+    {
+      "severity": "LOW",
+      "date": "2026-12-19",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads an",
+      "source": "thehackernews.com",
+      "company": "Meta AI",
+      "tags": [
+        "autonomous-ai",
+        "meta-ai"
+      ],
+      "id": "2026-12-19-five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-accounts-despite-2"
+    },
     {
       "id": "2026-12-18-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft",
       "severity": "CRITICAL",
@@ -571,26 +584,16 @@
       "tags": [
         "autonomous-ai"
       ]
-    },
-    {
-      "id": "2026-11-25-hackers-compromise-24-check-point-management-servers-in-suspected-ai-driven-atta",
-      "severity": "CRITICAL",
-      "date": "2026-11-25",
-      "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-      "summary": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world. The intrusion activity, tracked by GreyNoise under the moniker GreyNoise Threat 13 (GT13",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft"
+    "last_incident": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 19,
+    "critical_incidents": 18,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
