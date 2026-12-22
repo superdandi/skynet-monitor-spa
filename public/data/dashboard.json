@@ -35,7 +35,7 @@
       "market_share": 13,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 0,
+      "incidents_count": 1,
       "city": "London",
       "coords": [
         -0.13,
@@ -114,6 +114,31 @@
     }
   ],
   "incidents": [
+    {
+      "severity": "LOW",
+      "date": "2026-12-21",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install coun",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai",
+        "supply-chain"
+      ],
+      "id": "2026-12-21-over-9-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-inf"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-21",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script ca",
+      "source": "thehackernews.com",
+      "company": "Google DeepMind",
+      "tags": [
+        "google-deepmind"
+      ],
+      "id": "2026-12-21-attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerged-pull-re"
+    },
     {
       "id": "2026-12-19-five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-accounts-despite-2",
       "severity": "LOW",
@@ -561,34 +586,11 @@
       "tags": [
         "openai"
       ]
-    },
-    {
-      "id": "2026-11-30-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-specific-hardware",
-      "severity": "HIGH",
-      "date": "2026-11-30",
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "model-leak",
-        "backdoor"
-      ]
-    },
-    {
-      "id": "2026-11-30-threatbook-kills-open-source-version-of-cyberstrikeai-after-hackers-use-it-to-au",
-      "severity": "LOW",
-      "date": "2026-11-30",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects hav",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
+    "last_incident": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
   },
   "market_stats": {
     "companies_tracked": 8,
