@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 8,
+      "incidents_count": 6,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 4,
+      "incidents_count": 3,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -49,7 +49,7 @@
       "market_share": 10,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 3,
+      "incidents_count": 2,
       "city": "Menlo Park",
       "coords": [
         -122.19,
@@ -115,6 +115,37 @@
   ],
   "incidents": [
     {
+      "severity": "CRITICAL",
+      "date": "2026-12-22",
+      "title": "CVE: GHSA-gw97-ff7c-9v96 - TensorFlow has a heap out-of-buffer read vulnerability in the QuantizeAndDequantize operation",
+      "summary": "### Impact Attackers using Tensorflow can exploit the vulnerability. They can access heap memory which is not in the control of user, leading to a crash or RCE. When axis is larger than the dim of input, c->Dim(input,axis) goes out of bound. Same problem occurs in the QuantizeAndDequantizeV2/V3/V4/V",
+      "source": "github.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-22-cve-ghsa-gw97-ff7c-9v96-tensorflow-has-a-heap-out-of-buffer-read-vulnerability-i"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-12-22",
+      "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+      "summary": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace's tag at another tr",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-22-cve-ghsa-28fh-3wp4-rx6v-mlflow-has-authorization-bypass-through-writable-mlflow-"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-12-22",
+      "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+      "summary": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories that are never unloaded",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-22-cve-ghsa-p9cj-vqc4-6qf6-transformers-serve-model-pin-bypass-allows-arbitrary-mod"
+    },
+    {
+      "id": "2026-12-21-over-9-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-inf",
       "severity": "LOW",
       "date": "2026-12-21",
       "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
@@ -124,10 +155,10 @@
       "tags": [
         "autonomous-ai",
         "supply-chain"
-      ],
-      "id": "2026-12-21-over-9-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-inf"
+      ]
     },
     {
+      "id": "2026-12-21-attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerged-pull-re",
       "severity": "HIGH",
       "date": "2026-12-21",
       "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
@@ -136,8 +167,27 @@
       "company": "Google DeepMind",
       "tags": [
         "google-deepmind"
-      ],
-      "id": "2026-12-21-attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerged-pull-re"
+      ]
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-21",
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "summary": "The model is the problem and the solution",
+      "source": "theregister.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-21-gpt-6-2-cyber-is-really-good-at-make-me-root-exploit-chains"
+    },
+    {
+      "severity": "MODERATE",
+      "date": "2026-12-21",
+      "title": "CVE: GHSA-q5f3-5gj6-hmj7 - MLflow: DSPy non-pkl model loading bypasses the pickle deserialization control",
+      "summary": "MLflow's dspy flavor, versions >= 2.0, applies the MLFLOW_ALLOW_PICKLE_DESERIALIZATION=False security control only when the model_path ends in .pkl, which allows a remote attacker to execute arbitrary code via a crafted MLmodel artifact.",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-21-cve-ghsa-q5f3-5gj6-hmj7-mlflow-dspy-non-pkl-model-loading-bypasses-the-pickle-de"
     },
     {
       "id": "2026-12-19-five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-accounts-despite-2",
@@ -524,73 +574,11 @@
       "tags": [
         "anthropic"
       ]
-    },
-    {
-      "id": "2026-12-01-docker-sandboxes-flaw-lets-malicious-ai-agent-kit-updates-steal-developers-api-k",
-      "severity": "MODERATE",
-      "date": "2026-12-01",
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic",
-      "source": "thehackernews.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai",
-        "autonomous-ai",
-        "supply-chain"
-      ]
-    },
-    {
-      "id": "2026-12-01-hackers-flood-hugging-face-and-github-with-5-000-fake-game-cheat-malware-lures",
-      "severity": "HIGH",
-      "date": "2026-12-01",
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "supply-chain"
-      ]
-    },
-    {
-      "id": "2026-12-01-claude-ai-finds-quantum-attack-on-ml-kem-and-ml-dsa-math-but-it-is-far-from-prac",
-      "severity": "HIGH",
-      "date": "2026-12-01",
-      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quan",
-      "source": "thehackernews.com",
-      "company": "Anthropic",
-      "tags": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "2026-12-01-cve-ghsa-wqmh-qccw-pqwf-mlflow-filestore-trace-ids-allow-path-traversal-and-arbi",
-      "severity": "CRITICAL",
-      "date": "2026-12-01",
-      "title": "CVE: GHSA-wqmh-qccw-pqwf - MLflow FileStore trace IDs allow path traversal and arbitrary file writes",
-      "summary": "MLflow 3.17.1 and earlier contains a path traversal vulnerability in the FileStore tracking backend that allows unauthenticated attackers to control filesystem paths by submitting a crafted trace ID containing traversal sequences to the POST /api/3.0/mlflow/traces endpoint. Attackers can exploit Fil",
-      "source": "nvd.nist.gov",
-      "company": "Meta AI",
-      "tags": [
-        "meta-ai"
-      ]
-    },
-    {
-      "id": "2026-12-01-openai-s-latest-models-compromised-a-network-simulation-without-human-help-or-a-",
-      "severity": "CRITICAL",
-      "date": "2026-12-01",
-      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
-      "summary": "Security safeguards were disabled for the test, but the models are evolving fast",
-      "source": "theregister.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
+    "last_incident": "CVE: GHSA-gw97-ff7c-9v96 - TensorFlow has a heap out-of-buffer read vulnerability in the QuantizeAndDequantize operation"
   },
   "market_stats": {
     "companies_tracked": 8,
