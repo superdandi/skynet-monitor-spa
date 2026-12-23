@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 3,
+      "incidents_count": 2,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -115,34 +115,44 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-22-cve-ghsa-gw97-ff7c-9v96-tensorflow-has-a-heap-out-of-buffer-read-vulnerability-i",
       "severity": "CRITICAL",
       "date": "2026-12-22",
       "title": "CVE: GHSA-gw97-ff7c-9v96 - TensorFlow has a heap out-of-buffer read vulnerability in the QuantizeAndDequantize operation",
       "summary": "### Impact Attackers using Tensorflow can exploit the vulnerability. They can access heap memory which is not in the control of user, leading to a crash or RCE. When axis is larger than the dim of input, c->Dim(input,axis) goes out of bound. Same problem occurs in the QuantizeAndDequantizeV2/V3/V4/V",
       "source": "github.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-22-cve-ghsa-gw97-ff7c-9v96-tensorflow-has-a-heap-out-of-buffer-read-vulnerability-i"
+      "tags": []
     },
     {
+      "id": "2026-12-22-cve-ghsa-28fh-3wp4-rx6v-mlflow-has-authorization-bypass-through-writable-mlflow-",
       "severity": "MODERATE",
       "date": "2026-12-22",
       "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
       "summary": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace's tag at another tr",
       "source": "nvd.nist.gov",
       "company": null,
-      "tags": [],
-      "id": "2026-12-22-cve-ghsa-28fh-3wp4-rx6v-mlflow-has-authorization-bypass-through-writable-mlflow-"
+      "tags": []
     },
     {
+      "id": "2026-12-22-cve-ghsa-p9cj-vqc4-6qf6-transformers-serve-model-pin-bypass-allows-arbitrary-mod",
       "severity": "MODERATE",
       "date": "2026-12-22",
       "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
       "summary": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories that are never unloaded",
       "source": "nvd.nist.gov",
       "company": null,
+      "tags": []
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-22",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. ",
+      "source": "thehackernews.com",
+      "company": null,
       "tags": [],
-      "id": "2026-12-22-cve-ghsa-p9cj-vqc4-6qf6-transformers-serve-model-pin-bypass-allows-arbitrary-mod"
+      "id": "2026-12-22-microsoft-links-ivanti-credential-abuse-to-suspected-ai-assisted-storm-3429-camp"
     },
     {
       "id": "2026-12-21-over-9-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-inf",
@@ -170,24 +180,24 @@
       ]
     },
     {
+      "id": "2026-12-21-gpt-6-2-cyber-is-really-good-at-make-me-root-exploit-chains",
       "severity": "CRITICAL",
       "date": "2026-12-21",
       "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
       "summary": "The model is the problem and the solution",
       "source": "theregister.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-21-gpt-6-2-cyber-is-really-good-at-make-me-root-exploit-chains"
+      "tags": []
     },
     {
+      "id": "2026-12-21-cve-ghsa-q5f3-5gj6-hmj7-mlflow-dspy-non-pkl-model-loading-bypasses-the-pickle-de",
       "severity": "MODERATE",
       "date": "2026-12-21",
       "title": "CVE: GHSA-q5f3-5gj6-hmj7 - MLflow: DSPy non-pkl model loading bypasses the pickle deserialization control",
       "summary": "MLflow's dspy flavor, versions >= 2.0, applies the MLFLOW_ALLOW_PICKLE_DESERIALIZATION=False security control only when the model_path ends in .pkl, which allows a remote attacker to execute arbitrary code via a crafted MLmodel artifact.",
       "source": "nvd.nist.gov",
       "company": null,
-      "tags": [],
-      "id": "2026-12-21-cve-ghsa-q5f3-5gj6-hmj7-mlflow-dspy-non-pkl-model-loading-bypasses-the-pickle-de"
+      "tags": []
     },
     {
       "id": "2026-12-19-five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-accounts-despite-2",
@@ -562,18 +572,6 @@
       "tags": [
         "autonomous-ai"
       ]
-    },
-    {
-      "id": "2026-12-01-google-and-anthropic-ai-found-an-18-year-old-uefi-flaw-that-can-bypass-secure-bo",
-      "severity": "CRITICAL",
-      "date": "2026-12-01",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine o",
-      "source": "thehackernews.com",
-      "company": "Anthropic",
-      "tags": [
-        "anthropic"
-      ]
     }
   ],
   "threat_level": {
@@ -583,7 +581,7 @@
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 17,
+    "critical_incidents": 16,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
