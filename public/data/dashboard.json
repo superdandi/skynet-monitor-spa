@@ -145,14 +145,48 @@
       "tags": []
     },
     {
+      "id": "2026-12-22-microsoft-links-ivanti-credential-abuse-to-suspected-ai-assisted-storm-3429-camp",
       "severity": "HIGH",
       "date": "2026-12-22",
       "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
       "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. ",
       "source": "thehackernews.com",
       "company": null,
+      "tags": []
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-22",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for auth",
+      "source": "thehackernews.com",
+      "company": null,
       "tags": [],
-      "id": "2026-12-22-microsoft-links-ivanti-credential-abuse-to-suspected-ai-assisted-storm-3429-camp"
+      "id": "2026-12-22-tophant-s-mopmonk-security-llm-lifts-deepseek-score-by-58-on-exploitgym"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-22",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-22-vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials"
+    },
+    {
+      "severity": "LOW",
+      "date": "2026-12-22",
+      "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+      "summary": "<p>The post <a href=\"https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/\">AI agents are accelerating cyberattacks against states. Can they keep up?</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+      "source": "statescoop.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-22-ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up"
     },
     {
       "id": "2026-12-21-over-9-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-inf",
@@ -538,40 +572,6 @@
       "tags": [
         "autonomous-ai"
       ]
-    },
-    {
-      "id": "2026-12-02-microsoft-details-ai-assisted-isp-attack-that-compromised-three-peer-servers-in-",
-      "severity": "CRITICAL",
-      "date": "2026-12-02",
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shell",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-12-02-autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
-      "severity": "HIGH",
-      "date": "2026-12-02",
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
-      "source": "bleepingcomputer.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
-    },
-    {
-      "id": "2026-12-02-it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isp-s-ser",
-      "severity": "CRITICAL",
-      "date": "2026-12-02",
-      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
-      "summary": "And seven other orgs likely fell victim to similar attacks, too",
-      "source": "theregister.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
     }
   ],
   "threat_level": {
@@ -581,7 +581,7 @@
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 16,
+    "critical_incidents": 15,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
