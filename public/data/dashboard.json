@@ -155,16 +155,17 @@
       "tags": []
     },
     {
+      "id": "2026-12-22-tophant-s-mopmonk-security-llm-lifts-deepseek-score-by-58-on-exploitgym",
       "severity": "CRITICAL",
       "date": "2026-12-22",
       "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
       "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for auth",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-22-tophant-s-mopmonk-security-llm-lifts-deepseek-score-by-58-on-exploitgym"
+      "tags": []
     },
     {
+      "id": "2026-12-22-vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
       "severity": "HIGH",
       "date": "2026-12-22",
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -173,10 +174,10 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-22-vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials"
+      ]
     },
     {
+      "id": "2026-12-22-ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up",
       "severity": "LOW",
       "date": "2026-12-22",
       "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
@@ -185,8 +186,7 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-22-ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up"
+      ]
     },
     {
       "id": "2026-12-21-over-9-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-inf",
