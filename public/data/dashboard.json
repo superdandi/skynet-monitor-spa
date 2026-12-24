@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-23-anthropic-says-open-source-maintainers-patched-21-337-flaws-found-by-its-ai-scan",
       "severity": "MODERATE",
       "date": "2026-12-23",
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -123,20 +124,20 @@
       "company": "Anthropic",
       "tags": [
         "anthropic"
-      ],
-      "id": "2026-12-23-anthropic-says-open-source-maintainers-patched-21-337-flaws-found-by-its-ai-scan"
+      ]
     },
     {
+      "id": "2026-12-23-attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-win",
       "severity": "CRITICAL",
       "date": "2026-12-23",
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
       "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker re",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-23-attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-win"
+      "tags": []
     },
     {
+      "id": "2026-12-23-infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
       "severity": "CRITICAL",
       "date": "2026-12-23",
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -145,8 +146,7 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-23-infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks"
+      ]
     },
     {
       "id": "2026-12-22-cve-ghsa-gw97-ff7c-9v96-tensorflow-has-a-heap-out-of-buffer-read-vulnerability-i",
