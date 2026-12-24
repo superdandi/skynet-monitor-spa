@@ -115,6 +115,40 @@
   ],
   "incidents": [
     {
+      "severity": "MODERATE",
+      "date": "2026-12-23",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic"
+      ],
+      "id": "2026-12-23-anthropic-says-open-source-maintainers-patched-21-337-flaws-found-by-its-ai-scan"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-23",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker re",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-23-attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-win"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-23",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-23-infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks"
+    },
+    {
       "id": "2026-12-22-cve-ghsa-gw97-ff7c-9v96-tensorflow-has-a-heap-out-of-buffer-read-vulnerability-i",
       "severity": "CRITICAL",
       "date": "2026-12-22",
@@ -535,53 +569,16 @@
       "tags": [
         "openai"
       ]
-    },
-    {
-      "id": "2026-12-04-vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers",
-      "severity": "LOW",
-      "date": "2026-12-04",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-      "source": "bleepingcomputer.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
-    },
-    {
-      "id": "2026-12-03-fake-mcp-servers-on-github-target-claude-and-cursor-users-with-crypto-stealing-m",
-      "severity": "HIGH",
-      "date": "2026-12-03",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and poin",
-      "source": "thehackernews.com",
-      "company": "Anthropic",
-      "tags": [
-        "autonomous-ai",
-        "anthropic"
-      ]
-    },
-    {
-      "id": "2026-12-03-autonomous-ai-hacker-targets-perplexity-reportedly-breaches-two-other-companies",
-      "severity": "CRITICAL",
-      "date": "2026-12-03",
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attem",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "CVE: GHSA-gw97-ff7c-9v96 - TensorFlow has a heap out-of-buffer read vulnerability in the QuantizeAndDequantize operation"
+    "last_incident": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 15,
+    "critical_incidents": 16,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
