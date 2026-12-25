@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 2,
+      "incidents_count": 3,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -115,14 +115,51 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-24-researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infr",
       "severity": "LOW",
       "date": "2026-12-24",
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
       "source": "thehackernews.com",
       "company": null,
+      "tags": []
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-24",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic",
+        "zero-day"
+      ],
+      "id": "2026-12-24-papercut-warns-of-active-exploitation-of-multiple-unpatched-flaws-in-internet-fa"
+    },
+    {
+      "severity": "LOW",
+      "date": "2026-12-24",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
+      "source": "thehackernews.com",
+      "company": null,
       "tags": [],
-      "id": "2026-12-24-researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infr"
+      "id": "2026-12-24-threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-country-botnet-and-"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-24",
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "summary": "<p>Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.</p> <p>The post <a href=\"https://cyberscoop.com/exposed-servers-artex-ai-agents-ta",
+      "source": "cyberscoop.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai",
+        "ai-defense",
+        "data-exposure"
+      ],
+      "id": "2026-12-24-exposed-servers-reveal-how-ai-agents-are-going-after-the-us-government"
     },
     {
       "id": "2026-12-23-anthropic-says-open-source-maintainers-patched-21-337-flaws-found-by-its-ai-scan",
@@ -531,42 +568,6 @@
       "tags": [
         "autonomous-ai"
       ]
-    },
-    {
-      "id": "2026-12-07-now-we-re-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-p",
-      "severity": "HIGH",
-      "date": "2026-12-07",
-      "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
-      "summary": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
-      "source": "theregister.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
-    },
-    {
-      "id": "2026-12-06-fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
-      "severity": "LOW",
-      "date": "2026-12-06",
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-      "source": "bleepingcomputer.com",
-      "company": null,
-      "tags": [
-        "ai-defense"
-      ]
-    },
-    {
-      "id": "2026-12-05-fbi-warns-hackers-are-using-autonomous-ai-to-attack-government-and-critical-infr",
-      "severity": "CRITICAL",
-      "date": "2026-12-05",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
     }
   ],
   "threat_level": {
@@ -576,7 +577,7 @@
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 16,
+    "critical_incidents": 17,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
