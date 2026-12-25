@@ -125,6 +125,7 @@
       "tags": []
     },
     {
+      "id": "2026-12-24-papercut-warns-of-active-exploitation-of-multiple-unpatched-flaws-in-internet-fa",
       "severity": "CRITICAL",
       "date": "2026-12-24",
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -134,20 +135,20 @@
       "tags": [
         "anthropic",
         "zero-day"
-      ],
-      "id": "2026-12-24-papercut-warns-of-active-exploitation-of-multiple-unpatched-flaws-in-internet-fa"
+      ]
     },
     {
+      "id": "2026-12-24-threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-country-botnet-and-",
       "severity": "LOW",
       "date": "2026-12-24",
       "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
       "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-24-threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-country-botnet-and-"
+      "tags": []
     },
     {
+      "id": "2026-12-24-exposed-servers-reveal-how-ai-agents-are-going-after-the-us-government",
       "severity": "CRITICAL",
       "date": "2026-12-24",
       "title": "Exposed servers reveal how AI agents are going after the US government",
@@ -158,8 +159,7 @@
         "autonomous-ai",
         "ai-defense",
         "data-exposure"
-      ],
-      "id": "2026-12-24-exposed-servers-reveal-how-ai-agents-are-going-after-the-us-government"
+      ]
     },
     {
       "id": "2026-12-23-anthropic-says-open-source-maintainers-patched-21-337-flaws-found-by-its-ai-scan",
