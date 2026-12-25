@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 6,
+      "incidents_count": 5,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -114,6 +114,16 @@
     }
   ],
   "incidents": [
+    {
+      "severity": "LOW",
+      "date": "2026-12-24",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-24-researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infr"
+    },
     {
       "id": "2026-12-23-anthropic-says-open-source-maintainers-patched-21-337-flaws-found-by-its-ai-scan",
       "severity": "MODERATE",
@@ -557,23 +567,11 @@
       "tags": [
         "autonomous-ai"
       ]
-    },
-    {
-      "id": "2026-12-05-anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet",
-      "severity": "MODERATE",
-      "date": "2026-12-05",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "source": "bleepingcomputer.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner"
+    "last_incident": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
   },
   "market_stats": {
     "companies_tracked": 8,
