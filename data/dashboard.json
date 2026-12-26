@@ -1,0 +1,584 @@
+{
+  "companies": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "slug": "openai",
+      "market_share": 68,
+      "valuation_b": 852,
+      "threat_score": "CRITICAL",
+      "incidents_count": 5,
+      "city": "San Francisco",
+      "coords": [
+        -122.42,
+        37.77
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "market_share": 32,
+      "valuation_b": 900,
+      "threat_score": "HIGH",
+      "incidents_count": 3,
+      "city": "San Francisco",
+      "coords": [
+        -122.35,
+        37.74
+      ]
+    },
+    {
+      "id": "google-deepmind",
+      "name": "Google DeepMind",
+      "slug": "google-deepmind",
+      "market_share": 13,
+      "valuation_b": null,
+      "threat_score": "MODERATE",
+      "incidents_count": 1,
+      "city": "London",
+      "coords": [
+        -0.13,
+        51.51
+      ]
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI",
+      "slug": "meta-ai",
+      "market_share": 10,
+      "valuation_b": null,
+      "threat_score": "MODERATE",
+      "incidents_count": 2,
+      "city": "Menlo Park",
+      "coords": [
+        -122.19,
+        37.45
+      ]
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "slug": "xai",
+      "market_share": 2,
+      "valuation_b": 50,
+      "threat_score": "LOW",
+      "incidents_count": 0,
+      "city": "Palo Alto",
+      "coords": [
+        -122.14,
+        37.42
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "slug": "mistral",
+      "market_share": 1,
+      "valuation_b": 6,
+      "threat_score": "LOW",
+      "incidents_count": 0,
+      "city": "Paris",
+      "coords": [
+        2.35,
+        48.86
+      ]
+    },
+    {
+      "id": "z-ai-glm",
+      "name": "Z.ai (GLM)",
+      "slug": "z-ai-glm",
+      "market_share": 1,
+      "valuation_b": null,
+      "threat_score": "LOW",
+      "incidents_count": 0,
+      "city": "Beijing",
+      "coords": [
+        116.44,
+        39.92
+      ]
+    },
+    {
+      "id": "moonshot-ai",
+      "name": "Moonshot AI",
+      "slug": "moonshot-ai",
+      "market_share": 0.5,
+      "valuation_b": null,
+      "threat_score": "LOW",
+      "incidents_count": 0,
+      "city": "Beijing",
+      "coords": [
+        116.41,
+        39.9
+      ]
+    }
+  ],
+  "incidents": [
+    {
+      "id": "2026-12-24-researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infr",
+      "severity": "LOW",
+      "date": "2026-12-24",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-24-papercut-warns-of-active-exploitation-of-multiple-unpatched-flaws-in-internet-fa",
+      "severity": "CRITICAL",
+      "date": "2026-12-24",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic",
+        "zero-day"
+      ]
+    },
+    {
+      "id": "2026-12-24-threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-country-botnet-and-",
+      "severity": "LOW",
+      "date": "2026-12-24",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-24-exposed-servers-reveal-how-ai-agents-are-going-after-the-us-government",
+      "severity": "CRITICAL",
+      "date": "2026-12-24",
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "summary": "<p>Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.</p> <p>The post <a href=\"https://cyberscoop.com/exposed-servers-artex-ai-agents-ta",
+      "source": "cyberscoop.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai",
+        "ai-defense",
+        "data-exposure"
+      ]
+    },
+    {
+      "id": "2026-12-23-anthropic-says-open-source-maintainers-patched-21-337-flaws-found-by-its-ai-scan",
+      "severity": "MODERATE",
+      "date": "2026-12-23",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "2026-12-23-attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-win",
+      "severity": "CRITICAL",
+      "date": "2026-12-23",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker re",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-23-infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks",
+      "severity": "CRITICAL",
+      "date": "2026-12-23",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ]
+    },
+    {
+      "id": "2026-12-22-cve-ghsa-gw97-ff7c-9v96-tensorflow-has-a-heap-out-of-buffer-read-vulnerability-i",
+      "severity": "CRITICAL",
+      "date": "2026-12-22",
+      "title": "CVE: GHSA-gw97-ff7c-9v96 - TensorFlow has a heap out-of-buffer read vulnerability in the QuantizeAndDequantize operation",
+      "summary": "### Impact Attackers using Tensorflow can exploit the vulnerability. They can access heap memory which is not in the control of user, leading to a crash or RCE. When axis is larger than the dim of input, c->Dim(input,axis) goes out of bound. Same problem occurs in the QuantizeAndDequantizeV2/V3/V4/V",
+      "source": "github.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-cve-ghsa-28fh-3wp4-rx6v-mlflow-has-authorization-bypass-through-writable-mlflow-",
+      "severity": "MODERATE",
+      "date": "2026-12-22",
+      "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+      "summary": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace's tag at another tr",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-cve-ghsa-p9cj-vqc4-6qf6-transformers-serve-model-pin-bypass-allows-arbitrary-mod",
+      "severity": "MODERATE",
+      "date": "2026-12-22",
+      "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code execution",
+      "summary": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories that are never unloaded",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-microsoft-links-ivanti-credential-abuse-to-suspected-ai-assisted-storm-3429-camp",
+      "severity": "HIGH",
+      "date": "2026-12-22",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. ",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-tophant-s-mopmonk-security-llm-lifts-deepseek-score-by-58-on-exploitgym",
+      "severity": "CRITICAL",
+      "date": "2026-12-22",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for auth",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-22-vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials",
+      "severity": "HIGH",
+      "date": "2026-12-22",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ]
+    },
+    {
+      "id": "2026-12-22-ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up",
+      "severity": "LOW",
+      "date": "2026-12-22",
+      "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+      "summary": "<p>The post <a href=\"https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/\">AI agents are accelerating cyberattacks against states. Can they keep up?</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+      "source": "statescoop.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ]
+    },
+    {
+      "id": "2026-12-21-over-9-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-inf",
+      "severity": "LOW",
+      "date": "2026-12-21",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install coun",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai",
+        "supply-chain"
+      ]
+    },
+    {
+      "id": "2026-12-21-attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerged-pull-re",
+      "severity": "HIGH",
+      "date": "2026-12-21",
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script ca",
+      "source": "thehackernews.com",
+      "company": "Google DeepMind",
+      "tags": [
+        "google-deepmind"
+      ]
+    },
+    {
+      "id": "2026-12-21-gpt-6-2-cyber-is-really-good-at-make-me-root-exploit-chains",
+      "severity": "CRITICAL",
+      "date": "2026-12-21",
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "summary": "The model is the problem and the solution",
+      "source": "theregister.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-21-cve-ghsa-q5f3-5gj6-hmj7-mlflow-dspy-non-pkl-model-loading-bypasses-the-pickle-de",
+      "severity": "MODERATE",
+      "date": "2026-12-21",
+      "title": "CVE: GHSA-q5f3-5gj6-hmj7 - MLflow: DSPy non-pkl model loading bypasses the pickle deserialization control",
+      "summary": "MLflow's dspy flavor, versions >= 2.0, applies the MLFLOW_ALLOW_PICKLE_DESERIALIZATION=False security control only when the model_path ends in .pkl, which allows a remote attacker to execute arbitrary code via a crafted MLmodel artifact.",
+      "source": "nvd.nist.gov",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-19-five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-accounts-despite-2",
+      "severity": "LOW",
+      "date": "2026-12-19",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads an",
+      "source": "thehackernews.com",
+      "company": "Meta AI",
+      "tags": [
+        "autonomous-ai",
+        "meta-ai"
+      ]
+    },
+    {
+      "id": "2026-12-19-fake-fixes-in-openai-codex-claude-code-github-issues-push-malware",
+      "severity": "HIGH",
+      "date": "2026-12-19",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "source": "bleepingcomputer.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "2026-12-18-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft",
+      "severity": "CRITICAL",
+      "date": "2026-12-18",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-18-cve-ghsa-gqch-g4w5-7qcw-mlflow-createmodelversion-source-validation-does-not-che",
+      "severity": "HIGH",
+      "date": "2026-12-18",
+      "title": "CVE: GHSA-gqch-g4w5-7qcw - MLflow: CreateModelVersion source validation does not check READ permission on referenced run_id",
+      "summary": "### Affected / Patched Affected: MLflow deployments using the built-in basic-auth plugin, before 3.15.0. Fixed in **3.15.0** — `CreateModelVersion` now requires READ permission on the source `run_id`/`model_id` (https://github.com/mlflow/mlflow/pull/24293). ### Summary The `_validate_source_run` and",
+      "source": "github.com",
+      "company": null,
+      "tags": [
+        "model-leak",
+        "market-impact"
+      ]
+    },
+    {
+      "id": "2026-12-17-spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat",
+      "severity": "CRITICAL",
+      "date": "2026-12-17",
+      "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+      "summary": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
+      "source": "theregister.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-16-allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
+      "severity": "LOW",
+      "date": "2026-12-16",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-16-openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run",
+      "severity": "CRITICAL",
+      "date": "2026-12-16",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "summary": "Meet 'dynamic weird machine programming'",
+      "source": "theregister.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "2026-12-16-four-states-sued-ai-companies-citing-8216-reckless-8217-agentic-hacking-spree",
+      "severity": "LOW",
+      "date": "2026-12-16",
+      "title": "Four states sued AI companies, citing &#8216;reckless&#8217; agentic hacking spree",
+      "summary": "<p>The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.</p> <p>The post <a href=\"https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/\">Four states sued AI companies, citing &#8216;reckl",
+      "source": "cyberscoop.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai",
+        "autonomous-ai"
+      ]
+    },
+    {
+      "id": "2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steals-configs-in-six",
+      "severity": "CRITICAL",
+      "date": "2026-12-15",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication con",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ]
+    },
+    {
+      "id": "2026-12-14-attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-",
+      "severity": "CRITICAL",
+      "date": "2026-12-14",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been",
+      "source": "thehackernews.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai",
+        "backdoor"
+      ]
+    },
+    {
+      "id": "2026-12-14-zotero-mcp-server-release-hijacked-to-deliver-malware-for-windows-and-macos",
+      "severity": "CRITICAL",
+      "date": "2026-12-14",
+      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, ",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-12-ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+      "severity": "LOW",
+      "date": "2026-12-12",
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ]
+    },
+    {
+      "id": "2026-12-11-inside-pentera-apps-how-an-ai-agent-reasons-through-an-attack",
+      "severity": "LOW",
+      "date": "2026-12-11",
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, ",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ]
+    },
+    {
+      "id": "2026-12-10-hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-using-fake-captchas",
+      "severity": "LOW",
+      "date": "2026-12-10",
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run di",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ]
+    },
+    {
+      "id": "2026-12-10-python-library-with-238-million-monthly-downloads-has-unpatched-code-execution-f",
+      "severity": "MODERATE",
+      "date": "2026-12-10",
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker ca",
+      "source": "thehackernews.com",
+      "company": "OpenAI",
+      "tags": [
+        "openai"
+      ]
+    },
+    {
+      "id": "2026-12-09-anthropic-bans-use-of-claude-ai-to-develop-new-attacks-on-widely-used-cryptograp",
+      "severity": "LOW",
+      "date": "2026-12-09",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved ",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "2026-12-08-fortra-revokes-all-current-cobalt-strike-license-keys-after-reported-ai-driven-c",
+      "severity": "LOW",
+      "date": "2026-12-08",
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downloa",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-08-5-ai-attacks-of-2026-what-to-test-on-your-website-now",
+      "severity": "CRITICAL",
+      "date": "2026-12-08",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your we",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai",
+        "zero-day"
+      ]
+    },
+    {
+      "id": "2026-12-08-ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
+      "severity": "CRITICAL",
+      "date": "2026-12-08",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-08-cve-ghsa-7gwp-5pfp-969j-mlflow-unauthenticated-full-read-ssrf-in-webhook-deliver",
+      "severity": "HIGH",
+      "date": "2026-12-08",
+      "title": "CVE: GHSA-7gwp-5pfp-969j - MLflow: Unauthenticated full-read SSRF in webhook delivery: _validate_webhook_url bypassed via unvalidated HTTP redirects (and DNS re",
+      "summary": "### Summary The default MLflow Tracking Server (`mlflow server`, no authentication, default SQLite backend) exposes the model-registry webhooks API unauthenticated, including a synchronous `POST /api/2.0/mlflow/webhooks/{id}/test` endpoint that returns the upstream response status and body to the ca",
+      "source": "github.com",
+      "company": "Meta AI",
+      "tags": [
+        "meta-ai"
+      ]
+    },
+    {
+      "id": "2026-12-07-apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-no-patch-planned",
+      "severity": "CRITICAL",
+      "date": "2026-12-07",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authen",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": []
+    },
+    {
+      "id": "2026-12-07-ai-assisted-hacker-breaches-apereo-cas-servers-steals-about-9-000-mfa-secrets",
+      "severity": "CRITICAL",
+      "date": "2026-12-07",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\"",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ]
+    }
+  ],
+  "threat_level": {
+    "level": 4,
+    "last_incident": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
+  },
+  "market_stats": {
+    "companies_tracked": 8,
+    "total_incidents": 40,
+    "critical_incidents": 17,
+    "total_valuation": 1808,
+    "system_status": "ONLINE"
+  }
+}
