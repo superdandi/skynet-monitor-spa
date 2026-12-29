@@ -77,7 +77,7 @@
       "market_share": 1,
       "valuation_b": 6,
       "threat_score": "LOW",
-      "incidents_count": 0,
+      "incidents_count": 1,
       "city": "Paris",
       "coords": [
         2.35,
@@ -114,6 +114,18 @@
     }
   ],
   "incidents": [
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-28",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected ",
+      "source": "thehackernews.com",
+      "company": "Mistral AI",
+      "tags": [
+        "mistral"
+      ],
+      "id": "2026-12-28-intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-customer-code-and-secr"
+    },
     {
       "id": "2026-12-24-researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infr",
       "severity": "LOW",
@@ -556,23 +568,11 @@
       "source": "thehackernews.com",
       "company": null,
       "tags": []
-    },
-    {
-      "id": "2026-12-07-ai-assisted-hacker-breaches-apereo-cas-servers-steals-about-9-000-mfa-secrets",
-      "severity": "CRITICAL",
-      "date": "2026-12-07",
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\"",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
+    "last_incident": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
   },
   "market_stats": {
     "companies_tracked": 8,
