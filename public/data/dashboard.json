@@ -49,7 +49,7 @@
       "market_share": 10,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 2,
+      "incidents_count": 1,
       "city": "Menlo Park",
       "coords": [
         -122.19,
@@ -77,7 +77,7 @@
       "market_share": 1,
       "valuation_b": 6,
       "threat_score": "LOW",
-      "incidents_count": 1,
+      "incidents_count": 2,
       "city": "Paris",
       "coords": [
         2.35,
@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-28-intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-customer-code-and-secr",
       "severity": "CRITICAL",
       "date": "2026-12-28",
       "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
@@ -123,8 +124,53 @@
       "company": "Mistral AI",
       "tags": [
         "mistral"
+      ]
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-28",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "zero-day"
       ],
-      "id": "2026-12-28-intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-customer-code-and-secr"
+      "id": "2026-12-28-recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-coinbase-exploit-a"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-28",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry ",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-28-react2shell-attacker-steals-litellm-master-key-creates-virtual-key-with-1-millio"
+    },
+    {
+      "severity": "HIGH",
+      "date": "2026-12-28",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run ",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "backdoor"
+      ],
+      "id": "2026-12-28-hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-that-can-survive-unins"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-28",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "source": "bleepingcomputer.com",
+      "company": "Mistral AI",
+      "tags": [
+        "mistral"
+      ],
+      "id": "2026-12-28-mistral-ai-discloses-breach-asks-users-to-rotate-credentials"
     },
     {
       "id": "2026-12-24-researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infr",
@@ -520,51 +566,6 @@
       "date": "2026-12-08",
       "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
       "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downloa",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-12-08-5-ai-attacks-of-2026-what-to-test-on-your-website-now",
-      "severity": "CRITICAL",
-      "date": "2026-12-08",
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your we",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai",
-        "zero-day"
-      ]
-    },
-    {
-      "id": "2026-12-08-ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks",
-      "severity": "CRITICAL",
-      "date": "2026-12-08",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-      "source": "bleepingcomputer.com",
-      "company": null,
-      "tags": []
-    },
-    {
-      "id": "2026-12-08-cve-ghsa-7gwp-5pfp-969j-mlflow-unauthenticated-full-read-ssrf-in-webhook-deliver",
-      "severity": "HIGH",
-      "date": "2026-12-08",
-      "title": "CVE: GHSA-7gwp-5pfp-969j - MLflow: Unauthenticated full-read SSRF in webhook delivery: _validate_webhook_url bypassed via unvalidated HTTP redirects (and DNS re",
-      "summary": "### Summary The default MLflow Tracking Server (`mlflow server`, no authentication, default SQLite backend) exposes the model-registry webhooks API unauthenticated, including a synchronous `POST /api/2.0/mlflow/webhooks/{id}/test` endpoint that returns the upstream response status and body to the ca",
-      "source": "github.com",
-      "company": "Meta AI",
-      "tags": [
-        "meta-ai"
-      ]
-    },
-    {
-      "id": "2026-12-07-apache-warns-of-critical-9-8-rated-submarine-vulnerability-with-no-patch-planned",
-      "severity": "CRITICAL",
-      "date": "2026-12-07",
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authen",
       "source": "thehackernews.com",
       "company": null,
       "tags": []
