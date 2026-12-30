@@ -115,6 +115,19 @@
   ],
   "incidents": [
     {
+      "severity": "CRITICAL",
+      "date": "2026-12-29",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could all",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai",
+        "supply-chain"
+      ],
+      "id": "2026-12-29-hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpatched-in-3-npm-packag"
+    },
+    {
       "id": "2026-12-28-intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-customer-code-and-secr",
       "severity": "CRITICAL",
       "date": "2026-12-28",
@@ -127,6 +140,7 @@
       ]
     },
     {
+      "id": "2026-12-28-recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-coinbase-exploit-a",
       "severity": "CRITICAL",
       "date": "2026-12-28",
       "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
@@ -135,20 +149,20 @@
       "company": null,
       "tags": [
         "zero-day"
-      ],
-      "id": "2026-12-28-recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-coinbase-exploit-a"
+      ]
     },
     {
+      "id": "2026-12-28-react2shell-attacker-steals-litellm-master-key-creates-virtual-key-with-1-millio",
       "severity": "CRITICAL",
       "date": "2026-12-28",
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry ",
       "source": "thehackernews.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-28-react2shell-attacker-steals-litellm-master-key-creates-virtual-key-with-1-millio"
+      "tags": []
     },
     {
+      "id": "2026-12-28-hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-that-can-survive-unins",
       "severity": "HIGH",
       "date": "2026-12-28",
       "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
@@ -157,10 +171,10 @@
       "company": null,
       "tags": [
         "backdoor"
-      ],
-      "id": "2026-12-28-hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-that-can-survive-unins"
+      ]
     },
     {
+      "id": "2026-12-28-mistral-ai-discloses-breach-asks-users-to-rotate-credentials",
       "severity": "CRITICAL",
       "date": "2026-12-28",
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -169,8 +183,7 @@
       "company": "Mistral AI",
       "tags": [
         "mistral"
-      ],
-      "id": "2026-12-28-mistral-ai-discloses-breach-asks-users-to-rotate-credentials"
+      ]
     },
     {
       "id": "2026-12-24-researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infr",
@@ -559,26 +572,16 @@
       "tags": [
         "anthropic"
       ]
-    },
-    {
-      "id": "2026-12-08-fortra-revokes-all-current-cobalt-strike-license-keys-after-reported-ai-driven-c",
-      "severity": "LOW",
-      "date": "2026-12-08",
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downloa",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved"
+    "last_incident": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 17,
+    "critical_incidents": 18,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
