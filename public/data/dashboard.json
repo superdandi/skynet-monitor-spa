@@ -128,6 +128,7 @@
       ]
     },
     {
+      "id": "2026-12-29-google-confirms-hackers-stole-gemini-4-ai-model-code-in-christmas-cyberattack",
       "severity": "CRITICAL",
       "date": "2026-12-29",
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
@@ -136,10 +137,10 @@
       "company": "Google DeepMind",
       "tags": [
         "google-deepmind"
-      ],
-      "id": "2026-12-29-google-confirms-hackers-stole-gemini-4-ai-model-code-in-christmas-cyberattack"
+      ]
     },
     {
+      "id": "2026-12-29-a-defensive-framework-to-mitigate-agentic-attacks",
       "severity": "LOW",
       "date": "2026-12-29",
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
@@ -148,10 +149,10 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-29-a-defensive-framework-to-mitigate-agentic-attacks"
+      ]
     },
     {
+      "id": "2026-12-29-hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
       "severity": "CRITICAL",
       "date": "2026-12-29",
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -160,10 +161,10 @@
       "company": null,
       "tags": [
         "autonomous-ai"
-      ],
-      "id": "2026-12-29-hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent"
+      ]
     },
     {
+      "id": "2026-12-29-hackers-made-off-with-google-s-ai-code-company-says-in-sec-disclosure",
       "severity": "CRITICAL",
       "date": "2026-12-29",
       "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
@@ -172,8 +173,7 @@
       "company": "Google DeepMind",
       "tags": [
         "google-deepmind"
-      ],
-      "id": "2026-12-29-hackers-made-off-with-google-s-ai-code-company-says-in-sec-disclosure"
+      ]
     },
     {
       "id": "2026-12-28-intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-customer-code-and-secr",
