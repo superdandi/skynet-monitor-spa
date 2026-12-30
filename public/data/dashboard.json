@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 5,
+      "incidents_count": 4,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 3,
+      "incidents_count": 2,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -35,7 +35,7 @@
       "market_share": 13,
       "valuation_b": null,
       "threat_score": "MODERATE",
-      "incidents_count": 1,
+      "incidents_count": 3,
       "city": "London",
       "coords": [
         -0.13,
@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-29-hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpatched-in-3-npm-packag",
       "severity": "CRITICAL",
       "date": "2026-12-29",
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -124,8 +125,55 @@
       "tags": [
         "autonomous-ai",
         "supply-chain"
+      ]
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-29",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environ",
+      "source": "thehackernews.com",
+      "company": "Google DeepMind",
+      "tags": [
+        "google-deepmind"
       ],
-      "id": "2026-12-29-hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpatched-in-3-npm-packag"
+      "id": "2026-12-29-google-confirms-hackers-stole-gemini-4-ai-model-code-in-christmas-cyberattack"
+    },
+    {
+      "severity": "LOW",
+      "date": "2026-12-29",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-29-a-defensive-framework-to-mitigate-agentic-attacks"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-29",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-29-hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-29",
+      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+      "summary": "<p>Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.</p> <p>The post <a href=\"https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/\">Hackers made off with Google’s AI code, company says in SEC disclosure</a> ",
+      "source": "cyberscoop.com",
+      "company": "Google DeepMind",
+      "tags": [
+        "google-deepmind"
+      ],
+      "id": "2026-12-29-hackers-made-off-with-google-s-ai-code-company-says-in-sec-disclosure"
     },
     {
       "id": "2026-12-28-intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-customer-code-and-secr",
@@ -524,54 +572,6 @@
       "tags": [
         "autonomous-ai"
       ]
-    },
-    {
-      "id": "2026-12-11-inside-pentera-apps-how-an-ai-agent-reasons-through-an-attack",
-      "severity": "LOW",
-      "date": "2026-12-11",
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, ",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
-    },
-    {
-      "id": "2026-12-10-hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-using-fake-captchas",
-      "severity": "LOW",
-      "date": "2026-12-10",
-      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-      "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run di",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
-      ]
-    },
-    {
-      "id": "2026-12-10-python-library-with-238-million-monthly-downloads-has-unpatched-code-execution-f",
-      "severity": "MODERATE",
-      "date": "2026-12-10",
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker ca",
-      "source": "thehackernews.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai"
-      ]
-    },
-    {
-      "id": "2026-12-09-anthropic-bans-use-of-claude-ai-to-develop-new-attacks-on-widely-used-cryptograp",
-      "severity": "LOW",
-      "date": "2026-12-09",
-      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved ",
-      "source": "thehackernews.com",
-      "company": "Anthropic",
-      "tags": [
-        "anthropic"
-      ]
     }
   ],
   "threat_level": {
@@ -581,7 +581,7 @@
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 18,
+    "critical_incidents": 21,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
