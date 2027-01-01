@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 3,
+      "incidents_count": 2,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 4,
+      "incidents_count": 5,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -115,6 +115,7 @@
   ],
   "incidents": [
     {
+      "id": "2026-12-31-anthropic-also-faced-cyberattack-similar-to-one-that-led-to-google-s-gemini-4-co",
       "severity": "CRITICAL",
       "date": "2026-12-31",
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -123,10 +124,10 @@
       "company": "Anthropic",
       "tags": [
         "anthropic"
-      ],
-      "id": "2026-12-31-anthropic-also-faced-cyberattack-similar-to-one-that-led-to-google-s-gemini-4-co"
+      ]
     },
     {
+      "id": "2026-12-31-ai-assisted-hackers-abused-halopsa-ticket-api-weeks-before-halo2shell-disclosure",
       "severity": "LOW",
       "date": "2026-12-31",
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -135,8 +136,29 @@
       "company": null,
       "tags": [
         "autonomous-ai"
+      ]
+    },
+    {
+      "severity": "LOW",
+      "date": "2026-12-31",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "source": "bleepingcomputer.com",
+      "company": null,
+      "tags": [],
+      "id": "2026-12-31-virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks"
+    },
+    {
+      "severity": "CRITICAL",
+      "date": "2026-12-31",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "source": "bleepingcomputer.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic"
       ],
-      "id": "2026-12-31-ai-assisted-hackers-abused-halopsa-ticket-api-weeks-before-halo2shell-disclosure"
+      "id": "2026-12-31-anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
     },
     {
       "id": "2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to-steal-passwords-and-hijack-brows",
@@ -547,31 +569,6 @@
       "company": "OpenAI",
       "tags": [
         "openai"
-      ]
-    },
-    {
-      "id": "2026-12-16-four-states-sued-ai-companies-citing-8216-reckless-8217-agentic-hacking-spree",
-      "severity": "LOW",
-      "date": "2026-12-16",
-      "title": "Four states sued AI companies, citing &#8216;reckless&#8217; agentic hacking spree",
-      "summary": "<p>The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.</p> <p>The post <a href=\"https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/\">Four states sued AI companies, citing &#8216;reckl",
-      "source": "cyberscoop.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai",
-        "autonomous-ai"
-      ]
-    },
-    {
-      "id": "2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steals-configs-in-six",
-      "severity": "CRITICAL",
-      "date": "2026-12-15",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication con",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": [
-        "autonomous-ai"
       ]
     }
   ],
