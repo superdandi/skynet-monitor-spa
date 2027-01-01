@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 4,
+      "incidents_count": 3,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -21,7 +21,7 @@
       "market_share": 32,
       "valuation_b": 900,
       "threat_score": "HIGH",
-      "incidents_count": 3,
+      "incidents_count": 4,
       "city": "San Francisco",
       "coords": [
         -122.35,
@@ -116,6 +116,31 @@
   "incidents": [
     {
       "severity": "CRITICAL",
+      "date": "2026-12-31",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There",
+      "source": "thehackernews.com",
+      "company": "Anthropic",
+      "tags": [
+        "anthropic"
+      ],
+      "id": "2026-12-31-anthropic-also-faced-cyberattack-similar-to-one-that-led-to-google-s-gemini-4-co"
+    },
+    {
+      "severity": "LOW",
+      "date": "2026-12-31",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. I",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2026-12-31-ai-assisted-hackers-abused-halopsa-ticket-api-weeks-before-halo2shell-disclosure"
+    },
+    {
+      "id": "2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to-steal-passwords-and-hijack-brows",
+      "severity": "CRITICAL",
       "date": "2026-12-30",
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and c",
@@ -123,8 +148,7 @@
       "company": "Anthropic",
       "tags": [
         "anthropic"
-      ],
-      "id": "2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to-steal-passwords-and-hijack-brows"
+      ]
     },
     {
       "id": "2026-12-29-hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpatched-in-3-npm-packag",
@@ -549,39 +573,16 @@
       "tags": [
         "autonomous-ai"
       ]
-    },
-    {
-      "id": "2026-12-14-attackers-exploit-critical-vite-bug-to-plant-backdoor-targeting-claude-code-and-",
-      "severity": "CRITICAL",
-      "date": "2026-12-14",
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been",
-      "source": "thehackernews.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai",
-        "backdoor"
-      ]
-    },
-    {
-      "id": "2026-12-14-zotero-mcp-server-release-hijacked-to-deliver-malware-for-windows-and-macos",
-      "severity": "CRITICAL",
-      "date": "2026-12-14",
-      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, ",
-      "source": "thehackernews.com",
-      "company": null,
-      "tags": []
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions"
+    "last_incident": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 22,
+    "critical_incidents": 21,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
