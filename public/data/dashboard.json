@@ -7,7 +7,7 @@
       "market_share": 68,
       "valuation_b": 852,
       "threat_score": "CRITICAL",
-      "incidents_count": 2,
+      "incidents_count": 1,
       "city": "San Francisco",
       "coords": [
         -122.42,
@@ -114,6 +114,18 @@
     }
   ],
   "incidents": [
+    {
+      "severity": "HIGH",
+      "date": "2027-01-01",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-te",
+      "source": "thehackernews.com",
+      "company": null,
+      "tags": [
+        "autonomous-ai"
+      ],
+      "id": "2027-01-01-projectdiscovery-s-own-ai-agents-push-credential-stealing-code-into-nuclei-templ"
+    },
     {
       "id": "2026-12-31-anthropic-also-faced-cyberattack-similar-to-one-that-led-to-google-s-gemini-4-co",
       "severity": "CRITICAL",
@@ -558,28 +570,16 @@
       "source": "bleepingcomputer.com",
       "company": null,
       "tags": []
-    },
-    {
-      "id": "2026-12-16-openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run",
-      "severity": "CRITICAL",
-      "date": "2026-12-16",
-      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-      "summary": "Meet 'dynamic weird machine programming'",
-      "source": "theregister.com",
-      "company": "OpenAI",
-      "tags": [
-        "openai"
-      ]
     }
   ],
   "threat_level": {
     "level": 4,
-    "last_incident": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft"
+    "last_incident": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates"
   },
   "market_stats": {
     "companies_tracked": 8,
     "total_incidents": 40,
-    "critical_incidents": 21,
+    "critical_incidents": 20,
     "total_valuation": 1808,
     "system_status": "ONLINE"
   }
