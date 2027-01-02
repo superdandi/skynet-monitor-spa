@@ -139,16 +139,17 @@
       ]
     },
     {
+      "id": "2026-12-31-virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
       "severity": "LOW",
       "date": "2026-12-31",
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
       "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
       "source": "bleepingcomputer.com",
       "company": null,
-      "tags": [],
-      "id": "2026-12-31-virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks"
+      "tags": []
     },
     {
+      "id": "2026-12-31-anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
       "severity": "CRITICAL",
       "date": "2026-12-31",
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -157,8 +158,7 @@
       "company": "Anthropic",
       "tags": [
         "anthropic"
-      ],
-      "id": "2026-12-31-anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
+      ]
     },
     {
       "id": "2026-12-30-new-macos-rpg-stealer-poses-as-chrome-update-to-steal-passwords-and-hijack-brows",
